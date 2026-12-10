@@ -1,0 +1,15 @@
+{
+  "source": "michaelozon/candidate-matching-synthetic",
+  "revision": "178ab864dcad9910c5670d43e4bdbbb901a11f18",
+  "original_cvs": 10000,
+  "removed_cvs": 11,
+  "saved_cvs": 9989,
+  "unique_roles": 24,
+  "seniority": {
+    "Junior": 3367,
+    "Mid": 3361,
+    "Senior": 3261
+  },
+  "reported_2026": 0,
+  "verified_2026": 0
+}
