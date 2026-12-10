@@ -262,10 +262,9 @@ Thumbs.db
 # Temporary preprocessing files
 /data/tmp*/
 
-# Pending data-sharing review
-/data/processed/
-/data/corpus_manifest.csv
-
+# Job text pending redistribution review
+/data/processed/jobs/
 
 # Large collection checkpoint
 /data/raw/jobs/english_jobs_100k_checkpoint.sqlite3
+
