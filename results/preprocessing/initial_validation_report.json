@@ -1,0 +1,27 @@
+{
+    "total_jobs": 100000,
+    "total_cvs": 9989,
+    "total_documents": 109989,
+    "job_validation": {
+        "total": 100000
+    },
+    "cv_validation": {
+        "total": 9989,
+        "missing_publication_date": 9989
+    },
+    "date_validation": {
+        "valid_dates": 100000,
+        "source_reported_2026": 60000,
+        "first_seen_available": 100000,
+        "last_seen_available": 100000,
+        "other_years": 40000,
+        "posted_after_first_seen": 6127,
+        "posted_after_last_seen": 1
+    },
+    "overlapping_document_ids": 0,
+    "source_reported_freshness": 0.5455090963641819,
+    "minimum_required_freshness": 0.3,
+    "source_reported_target_met": true,
+    "date_evidence": "Source-provided posted_at",
+    "independent_verification": false
+}

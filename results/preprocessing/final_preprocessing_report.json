@@ -1,0 +1,32 @@
+{
+    "total_jobs": 100000,
+    "total_cvs": 9989,
+    "total_documents": 109989,
+    "records_removed": 0,
+    "duplicate_document_ids": 0,
+    "job_repeated_content_records": 13,
+    "cv_repeated_content_records_ignoring_ids": 0,
+    "source_reported_2026": 60000,
+    "source_reported_freshness_percent": 54.55,
+    "conservative_freshness_percent": 48.98,
+    "source_reported_target_met": true,
+    "conservative_target_met": true,
+    "independent_date_verification": false,
+    "processing_statistics": {
+        "job_description": 100000,
+        "total": 109989,
+        "changed_texts": 80318,
+        "job_description:possible_phone_number": 2149,
+        "documents_with_privacy_flags": 8412,
+        "job_description:short_description": 5587,
+        "job_description:possible_email": 7378,
+        "job_description:posted_after_first_seen": 6127,
+        "job_description:posted_after_last_seen": 1,
+        "cv": 9989,
+        "cv:publication_date_unknown": 9989
+    },
+    "processed_data_size_MB": 172.2,
+    "manifest_size_MB": 44.07,
+    "near_duplicate_review_pending": true,
+    "full_privacy_review_pending": true
+}

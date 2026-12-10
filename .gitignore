@@ -222,12 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Temporary database checkpoints
-*.sqlite3
-*.sqlite3-wal
-*.sqlite3-shm
-*.sqlite3-journal
-
 # Temporary files
 *.tmp
 
@@ -240,3 +234,38 @@ __pycache__/
 # Original unsplit Jobs Dataset
 /data/raw/jobs/english_jobs.parquet
 
+# Generated large artifacts
+artifacts/indexes/
+artifacts/embeddings/
+artifacts/model_adapter/
+
+# Potentially sensitive reports
+results/preprocessing/job_title_distribution.csv
+results/splitting/exact_duplicate_documents.csv
+results/trace_logs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Additional secret files
+.env.*
+!.env.example
+
+# Temporary databases
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.db
+
+# Temporary preprocessing files
+/data/tmp*/
+
+# Pending data-sharing review
+/data/processed/
+/data/corpus_manifest.csv
+
+
+# Large collection checkpoint
+/data/raw/jobs/english_jobs_100k_checkpoint.sqlite3

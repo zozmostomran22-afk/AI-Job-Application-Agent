@@ -1,0 +1,8 @@
+metric,value
+Total job descriptions,100000.0
+Total synthetic CVs,9989.0
+Total corpus documents,109989.0
+Source-reported 2026 documents,60000.0
+Independently verified 2026 documents,0.0
+Source-reported freshness (%),54.55
+Required freshness (%),30.0

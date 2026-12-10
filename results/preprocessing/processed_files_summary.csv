@@ -1,0 +1,6 @@
+file,format,rows,size_MB
+processed_jobs_part_01.parquet,Parquet,25000,43.41
+processed_jobs_part_02.parquet,Parquet,25000,46.74
+processed_jobs_part_03.parquet,Parquet,25000,27.87
+processed_jobs_part_04.parquet,Parquet,25000,33.82
+processed_cvs.jsonl,JSONL,9989,20.36

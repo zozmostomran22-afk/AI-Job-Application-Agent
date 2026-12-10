@@ -1,0 +1,22 @@
+{
+    "job_quality": {
+        "total": 100000,
+        "under_100_words": 5592,
+        "duplicate_text_records": 0
+    },
+    "cv_quality": {
+        "total": 9989,
+        "duplicate_text_records": 0
+    },
+    "unique_job_titles": 74436,
+    "unique_cv_roles": 24,
+    "unique_cv_skills": 73,
+    "covered_cv_roles_by_title": 24,
+    "total_cv_roles": 24,
+    "job_text_duplicates": 0,
+    "cv_text_duplicates": 0,
+    "cv_data_type": "synthetic",
+    "job_data_type": "real_job_postings",
+    "role_matching_method": "normalized exact and phrase title matching",
+    "records_removed": 0
+}
