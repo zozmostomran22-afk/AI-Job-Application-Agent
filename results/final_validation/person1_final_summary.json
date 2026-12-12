@@ -1,0 +1,476 @@
+{
+  "stage": "09_Final_Validation",
+  "status": "completed",
+  "scope": "Person 1 only",
+  "source_reports": {
+    "jobs": {
+      "path": "results/data_collection/english_jobs_counts.json",
+      "sha256": "52b94a4e973376996c5d6cd29d35680fc9e4657bc05c57548e873a119e30f662"
+    },
+    "cvs": {
+      "path": "results/data_collection/english_cvs_counts.json",
+      "sha256": "1433637438fd020d54bd36c8ac0cd1d6a9b5e572b360eb33df7b76f56f7d0aa0"
+    },
+    "splitting": {
+      "path": "results/splitting/splitting_report.json",
+      "sha256": "ebccba76b4ef751f43ff8fa8c5c4525487f594f5e7dfe4c0de79923237fba38c"
+    },
+    "annotation": {
+      "path": "results/splitting/reference_annotation_report.json",
+      "sha256": "48c7c4647e3f48d2642cd10568ede42bd8a9e139e2518ab9e40c0a1ccb431bb8"
+    },
+    "chunking": {
+      "path": "results/chunking/chunking_report.json",
+      "sha256": "157302394e5ee2a0b25d77aa9a758051cb8986ff4d9b3be91ecc3308e7b464f2"
+    },
+    "retrieval": {
+      "path": "results/retrieval/retrieval_report.json",
+      "sha256": "b424061b63fc7323024d94f65f64cdd534f389e1eec3697fa8f142094134bc65"
+    },
+    "retrieval_evaluation": {
+      "path": "results/retrieval_evaluation/retrieval_evaluation_report.json",
+      "sha256": "d894dd2218d7ce910ba52d65450c8c1b5a8dfdfafdbc13937662d40c5407c1b3"
+    },
+    "baseline": {
+      "path": "results/baseline/baseline_report.json",
+      "sha256": "d5a574d37dfccf88287e73870f8ab747c9f573678165a020a25f8c4457a16a4b"
+    }
+  },
+  "preprocessing_reports_found": [
+    "results/preprocessing/data_quality_report.json",
+    "results/preprocessing/final_preprocessing_report.json",
+    "results/preprocessing/initial_validation_report.json"
+  ],
+  "corpus": [
+    {
+      "document_type": "cv",
+      "documents": 9989,
+      "reported_2026": 0,
+      "conservative_2026": 0,
+      "privacy_flagged": 0,
+      "quality_flagged": 0,
+      "date_flagged": 9989,
+      "mean_words": 72.0092101311
+    },
+    {
+      "document_type": "job_description",
+      "documents": 100000,
+      "reported_2026": 60000,
+      "conservative_2026": 53873,
+      "privacy_flagged": 8412,
+      "quality_flagged": 5587,
+      "date_flagged": 6127,
+      "mean_words": 521.4856
+    }
+  ],
+  "splits": [
+    {
+      "split": "dev",
+      "cv": 999,
+      "job_description": 10000
+    },
+    {
+      "split": "model_test",
+      "cv": 999,
+      "job_description": 10000
+    },
+    {
+      "split": "train",
+      "cv": 6992,
+      "job_description": 70000
+    },
+    {
+      "split": "workflow_test",
+      "cv": 999,
+      "job_description": 10000
+    }
+  ],
+  "freshness": [
+    {
+      "split": "dev",
+      "documents": 10999,
+      "reported_2026": 6000,
+      "conservative_2026": 5387,
+      "reported_2026_rate": 0.5455041367,
+      "conservative_2026_rate": 0.4897717974
+    },
+    {
+      "split": "model_test",
+      "documents": 10999,
+      "reported_2026": 6000,
+      "conservative_2026": 5388,
+      "reported_2026_rate": 0.5455041367,
+      "conservative_2026_rate": 0.4898627148
+    },
+    {
+      "split": "train",
+      "documents": 76992,
+      "reported_2026": 42000,
+      "conservative_2026": 37711,
+      "reported_2026_rate": 0.5455112219,
+      "conservative_2026_rate": 0.4898041355
+    },
+    {
+      "split": "workflow_test",
+      "documents": 10999,
+      "reported_2026": 6000,
+      "conservative_2026": 5387,
+      "reported_2026_rate": 0.5455041367,
+      "conservative_2026_rate": 0.4897717974
+    }
+  ],
+  "chunk_counts": {
+    "fixed_size": 469373,
+    "section_based": 562932
+  },
+  "index_statistics": [
+    {
+      "strategy": "fixed_size",
+      "chunks": 469373,
+      "encoded_chunks": 468824,
+      "reused_embeddings": 549,
+      "embedding_seconds": 19232.4666713999,
+      "dense_build_seconds": 4.0944763,
+      "sparse_build_seconds": 82.1662741999,
+      "vector_bytes": 720957568,
+      "faiss_bytes": 724713712
+    },
+    {
+      "strategy": "section_based",
+      "chunks": 562932,
+      "encoded_chunks": 354660,
+      "reused_embeddings": 208272,
+      "embedding_seconds": 13396.9606472993,
+      "dense_build_seconds": 4.4281951,
+      "sparse_build_seconds": 70.6255418,
+      "vector_bytes": 864664192,
+      "faiss_bytes": 869168808
+    }
+  ],
+  "retrieval_selection": {
+    "current_pair": {
+      "strategy": "fixed_size",
+      "method": "dense"
+    },
+    "corpus_split": {
+      "strategy": "section_based",
+      "method": "hybrid"
+    }
+  },
+  "selected_retrieval_results": [
+    {
+      "evaluation_split": "dev",
+      "scope": "current_pair",
+      "strategy": "fixed_size",
+      "method": "dense",
+      "relevant_chunks": 1.0416666667,
+      "returned_chunks": 6.1666666667,
+      "reference_spans": 1.125,
+      "mrr_at_20": 0.89375,
+      "precision_at_1": 0.8333333333,
+      "recall_at_1": 0.8125,
+      "ndcg_at_1": 0.8333333333,
+      "hit_at_1": 0.8333333333,
+      "span_recall_at_1": 0.8333333333,
+      "evidence_coverage_at_1": 0.8333333333,
+      "target_document_hit_at_1": 0.875,
+      "precision_at_3": 0.3055555556,
+      "recall_at_3": 0.8958333333,
+      "ndcg_at_3": 0.8697919458,
+      "hit_at_3": 0.9166666667,
+      "span_recall_at_3": 0.9166666667,
+      "evidence_coverage_at_3": 0.9166666667,
+      "target_document_hit_at_3": 1.0,
+      "precision_at_5": 0.2083333333,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9148585078,
+      "hit_at_5": 1.0,
+      "span_recall_at_5": 1.0,
+      "evidence_coverage_at_5": 1.0,
+      "target_document_hit_at_5": 1.0,
+      "precision_at_10": 0.1041666667,
+      "recall_at_10": 1.0,
+      "ndcg_at_10": 0.9148585078,
+      "hit_at_10": 1.0,
+      "span_recall_at_10": 1.0,
+      "evidence_coverage_at_10": 1.0,
+      "target_document_hit_at_10": 1.0,
+      "precision_at_20": 0.0520833333,
+      "recall_at_20": 1.0,
+      "ndcg_at_20": 0.9148585078,
+      "hit_at_20": 1.0,
+      "span_recall_at_20": 1.0,
+      "evidence_coverage_at_20": 1.0,
+      "target_document_hit_at_20": 1.0,
+      "queries": 24
+    },
+    {
+      "evaluation_split": "dev",
+      "scope": "corpus_split",
+      "strategy": "section_based",
+      "method": "hybrid",
+      "relevant_chunks": 1.0833333333,
+      "returned_chunks": 20.0,
+      "reference_spans": 1.125,
+      "mrr_at_20": 0.2576388889,
+      "precision_at_1": 0.2083333333,
+      "recall_at_1": 0.2083333333,
+      "ndcg_at_1": 0.2083333333,
+      "hit_at_1": 0.2083333333,
+      "span_recall_at_1": 0.2083333333,
+      "evidence_coverage_at_1": 0.2083333333,
+      "target_document_hit_at_1": 0.25,
+      "precision_at_3": 0.0972222222,
+      "recall_at_3": 0.2916666667,
+      "ndcg_at_3": 0.2554554064,
+      "hit_at_3": 0.2916666667,
+      "span_recall_at_3": 0.2916666667,
+      "evidence_coverage_at_3": 0.2916666667,
+      "target_document_hit_at_3": 0.2916666667,
+      "precision_at_5": 0.0666666667,
+      "recall_at_5": 0.3333333333,
+      "ndcg_at_5": 0.273400263,
+      "hit_at_5": 0.3333333333,
+      "span_recall_at_5": 0.3333333333,
+      "evidence_coverage_at_5": 0.3333333333,
+      "target_document_hit_at_5": 0.4166666667,
+      "precision_at_10": 0.0375,
+      "recall_at_10": 0.375,
+      "ndcg_at_10": 0.2854446307,
+      "hit_at_10": 0.375,
+      "span_recall_at_10": 0.375,
+      "evidence_coverage_at_10": 0.375,
+      "target_document_hit_at_10": 0.4583333333,
+      "precision_at_20": 0.01875,
+      "recall_at_20": 0.375,
+      "ndcg_at_20": 0.2854446307,
+      "hit_at_20": 0.375,
+      "span_recall_at_20": 0.375,
+      "evidence_coverage_at_20": 0.375,
+      "target_document_hit_at_20": 0.5,
+      "queries": 24
+    },
+    {
+      "evaluation_split": "test",
+      "scope": "current_pair",
+      "strategy": "fixed_size",
+      "method": "dense",
+      "relevant_chunks": 1.0833333333,
+      "returned_chunks": 7.3333333333,
+      "reference_spans": 1.0833333333,
+      "mrr_at_20": 0.8159722222,
+      "precision_at_1": 0.6666666667,
+      "recall_at_1": 0.625,
+      "ndcg_at_1": 0.6666666667,
+      "hit_at_1": 0.6666666667,
+      "span_recall_at_1": 0.6666666667,
+      "evidence_coverage_at_1": 0.6666666667,
+      "target_document_hit_at_1": 0.75,
+      "precision_at_3": 0.3472222222,
+      "recall_at_3": 0.9583333333,
+      "ndcg_at_3": 0.8452324384,
+      "hit_at_3": 0.9583333333,
+      "span_recall_at_3": 0.9583333333,
+      "evidence_coverage_at_3": 0.9583333333,
+      "target_document_hit_at_3": 1.0,
+      "precision_at_5": 0.2166666667,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.863177295,
+      "hit_at_5": 1.0,
+      "span_recall_at_5": 1.0,
+      "evidence_coverage_at_5": 1.0,
+      "target_document_hit_at_5": 1.0,
+      "precision_at_10": 0.1083333333,
+      "recall_at_10": 1.0,
+      "ndcg_at_10": 0.863177295,
+      "hit_at_10": 1.0,
+      "span_recall_at_10": 1.0,
+      "evidence_coverage_at_10": 1.0,
+      "target_document_hit_at_10": 1.0,
+      "precision_at_20": 0.0541666667,
+      "recall_at_20": 1.0,
+      "ndcg_at_20": 0.863177295,
+      "hit_at_20": 1.0,
+      "span_recall_at_20": 1.0,
+      "evidence_coverage_at_20": 1.0,
+      "target_document_hit_at_20": 1.0,
+      "queries": 24
+    },
+    {
+      "evaluation_split": "test",
+      "scope": "corpus_split",
+      "strategy": "section_based",
+      "method": "hybrid",
+      "relevant_chunks": 1.125,
+      "returned_chunks": 20.0,
+      "reference_spans": 1.0833333333,
+      "mrr_at_20": 0.1452686203,
+      "precision_at_1": 0.0833333333,
+      "recall_at_1": 0.0625,
+      "ndcg_at_1": 0.0833333333,
+      "hit_at_1": 0.0833333333,
+      "span_recall_at_1": 0.0833333333,
+      "evidence_coverage_at_1": 0.0833333333,
+      "target_document_hit_at_1": 0.1666666667,
+      "precision_at_3": 0.0555555556,
+      "recall_at_3": 0.1458333333,
+      "ndcg_at_3": 0.1197919458,
+      "hit_at_3": 0.1666666667,
+      "span_recall_at_3": 0.1666666667,
+      "evidence_coverage_at_3": 0.1666666667,
+      "target_document_hit_at_3": 0.1666666667,
+      "precision_at_5": 0.05,
+      "recall_at_5": 0.1875,
+      "ndcg_at_5": 0.1406780223,
+      "hit_at_5": 0.2083333333,
+      "span_recall_at_5": 0.1875,
+      "evidence_coverage_at_5": 0.1875,
+      "target_document_hit_at_5": 0.2083333333,
+      "precision_at_10": 0.0291666667,
+      "recall_at_10": 0.2291666667,
+      "ndcg_at_10": 0.1545669112,
+      "hit_at_10": 0.25,
+      "span_recall_at_10": 0.2291666667,
+      "evidence_coverage_at_10": 0.2291666667,
+      "target_document_hit_at_10": 0.25,
+      "precision_at_20": 0.01875,
+      "recall_at_20": 0.2916666667,
+      "ndcg_at_20": 0.1716936956,
+      "hit_at_20": 0.3333333333,
+      "span_recall_at_20": 0.2916666667,
+      "evidence_coverage_at_20": 0.2916666667,
+      "target_document_hit_at_20": 0.4166666667,
+      "queries": 24
+    }
+  ],
+  "baseline": {
+    "stage": "08_Baseline",
+    "status": "completed",
+    "generation_status": "completed_with_validation_failure",
+    "configuration_sha256": "4c1fd056a0303350b52ebc526194b3b04bad89e7b248701aaa9aba1e52c877a8",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "prompt_version": "v3",
+    "baseline_type": "single_llm_full_supplied_documents_no_retrieval_no_agents",
+    "test_cases": 40,
+    "valid_outputs": 39,
+    "failed_outputs": 1,
+    "failed_case_ids": [
+      "WF_039"
+    ],
+    "failure_details": {
+      "WF_039": {
+        "status": "validation_failed",
+        "reason": "Message and disclaimer required.",
+        "observed_diagnostic_route": "out_of_scope",
+        "invalid_field": "disclaimer",
+        "failure_type": "local_validation_error",
+        "diagnostic_source": "Observed diagnostic cell output"
+      }
+    },
+    "generation_success_rate": 0.975,
+    "generation_failure_rate": 0.025,
+    "pilot_cases": 2,
+    "pilot_outputs": 2,
+    "historical_pilot_versions": [
+      "v1",
+      "v2"
+    ],
+    "citation_protocol": "v3 source span IDs resolved to exact source text",
+    "route_accuracy": 0.925,
+    "route_accuracy_denominator": 40,
+    "route_accuracy_valid_outputs_only": 0.9487179487179487,
+    "route_accuracy_valid_outputs_denominator": 39,
+    "first_attempt_structural_acceptance": 0.725,
+    "final_structural_acceptance": 0.975,
+    "citations_checked": 890,
+    "valid_exact_citations": 890,
+    "citation_membership_and_exact_quote_rate": 1.0,
+    "reference_requirements_total": 267,
+    "logged_test_requests_started": 64,
+    "logged_test_validation_failures": 18,
+    "logged_test_api_errors": 6,
+    "logged_test_rate_limits": 1,
+    "logged_test_requests_with_usage": 57,
+    "logged_test_input_tokens": 142349,
+    "logged_test_output_tokens": 68438,
+    "logged_test_total_tokens": 210787,
+    "total_logged_test_api_latency_seconds": 254.081479700013,
+    "mean_logged_test_api_latency_seconds_per_case": 6.3520369925003255,
+    "mean_accepted_call_latency_seconds": 4.668649364102189,
+    "logged_all_pilot_and_test_total_tokens": 307187,
+    "paid_api_cost_usd": 0.0,
+    "cost_basis": "User-confirmed free tier; no paid fallback. Billing not independently verified.",
+    "api_credentials_changed_during_execution": true,
+    "corpus_embeddings_recomputed": 0,
+    "reference_status": "AI-annotated, human review pending",
+    "reference_dataset_sha256": "5ad1c248fab31cc71bf31c61ed8d069fb80c82d82ec39b3aa25dcf26558f0a47",
+    "semantic_judging_status": "pending final evaluation",
+    "execution_amendments": {
+      "baseline_repair_revision.json": {
+        "sha256": "62d1a387d35c1571ad03828873e19ece437fb0ae9579c39e8479aac6af82706a"
+      },
+      "baseline_completion_budget_overrides.json": {
+        "sha256": "56392c38edbf4dd7763e3fe07205b689a6ba9d977dd3562201c75f0dc47483c3"
+      },
+      "baseline_completion_budget_policy.json": {
+        "sha256": "f6e4ac23b6a9c9f43cf946ed36e405ba47d26d95e69f950500193d5910cc83ff"
+      },
+      "baseline_compact_input_policy.json": {
+        "sha256": "c1305adc3acf63276f97a89657f396a521734ea552ecbcc4f9287e949d37dfbd"
+      },
+      "baseline_adaptive_policy.json": {
+        "sha256": "e453321ad6ea823efed669d1d624e6fa4c3824509d53f14bd5dcc2a0ce476b5d"
+      },
+      "baseline_adaptive_preflight.json": {
+        "sha256": "2c6b5e398c7184b783e0675240cf4a01caa527c47be4bf6c79308788020e94e2"
+      }
+    },
+    "execution_settings_identical_for_all_cases": false,
+    "failed_cases_excluded_from_evaluation": false,
+    "evaluation_api_requests": 0,
+    "limitations": [
+      "Small test set with AI-generated references.",
+      "One test case failed structural validation after repeated recovery attempts.",
+      "WF_039 was correctly routed in the observed diagnostic response, but its disclaimer was empty. It is counted as an unsuccessful end-to-end output.",
+      "Failed generation remains in the denominator of all-case routing and structural metrics.",
+      "Citation checks establish source membership and exact quotation, not semantic entailment or claim completeness.",
+      "Citation rates are calculated over citations in accepted outputs only.",
+      "First-pass and repaired outputs are distinguished.",
+      "Request representation, completion budgets and repair instructions were amended during test execution to address technical failures.",
+      "Previously accepted checkpoints were preserved. Not all cases used identical execution settings.",
+      "Logged latency excludes quota waiting and pacing.",
+      "Requests without returned usage may not have recorded token counts.",
+      "API credentials changed during resumed execution; account and billing details were not independently verified.",
+      "Full-document no-RAG baseline uses supplied documents, not closed-book generation.",
+      "No semantic verifier agent was used.",
+      "Semantic correctness and human evaluation remain pending."
+    ]
+  },
+  "checks_passed": 194,
+  "checks_failed": 0,
+  "additional_api_requests": 0,
+  "additional_model_training": 0,
+  "corpus_embeddings_recomputed": 0,
+  "limitations": [
+    "Source-reported dates and conservative date-flag screening are not independent date verification.",
+    "Privacy detection is heuristic; public redistribution and repository history require separate review.",
+    "Duplicate grouping is approximate; split checks do not prove absence of every semantic duplicate.",
+    "Retrieval references are AI-annotated and exact-span checked; optional human reference review was deferred.",
+    "Current-pair retrieval and corpus-wide research retrieval have different candidate pools; the corpus winner is not used for runtime candidate matching.",
+    "The baseline used full supplied documents without ranked retrieval or agents. It retained one structural failure (WF_039).",
+    "Baseline request format, output budgets and repair instructions changed during test execution; do not interpret first/final acceptance as a controlled causal ablation.",
+    "The baseline routing and exact-citation checks do not establish semantic correctness or requirement coverage.",
+    "Logged API usage omits requests without returned usage; billed costs have not been independently verified.",
+    "The existing Notebook 08 includes recovery cells; this audit uses committed result artifacts rather than re-running that notebook.",
+    "Raw rankings and full index caches are not required for this audit; local availability is recorded, not full index revalidation."
+  ],
+  "remaining_full_project_work": [
+    "Small-model PEFT training and held-out comparison with the same base model and a large prompted API model; manually review a sample of training labels.",
+    "Three-role orchestration, computation and artifact tools, verifier and bounded revision, trace logging.",
+    "Final semantic evaluation on all 40 workflow cases, LLM judge rubric, 15 human-graded outputs and agreement.",
+    "Controlled no-RAG, no-verifier and base-versus-tuned ablations; adversarial testing and safety checks; live demo.",
+    "Final integrated report and presentation after the team finishes."
+  ],
+  "not_a_handover_document": true
+}

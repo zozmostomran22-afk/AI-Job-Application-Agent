@@ -1,0 +1,11 @@
+strategy,part,chunks,file_bytes
+fixed_size,jobs_part_01,128947,1998467
+fixed_size,jobs_part_02,152689,2220722
+fixed_size,jobs_part_03,79700,1475965
+fixed_size,jobs_part_04,98048,1671530
+fixed_size,cvs,9989,151803
+section_based,jobs_part_01,142946,2268759
+section_based,jobs_part_02,168639,2517653
+section_based,jobs_part_03,90123,1669077
+section_based,jobs_part_04,111279,1917946
+section_based,cvs,49945,403623

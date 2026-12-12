@@ -1,0 +1,38 @@
+section,metric,value,unit,source,note
+Corpus,Total documents,109989.0,documents,data/corpus_manifest.csv,
+Corpus,Job descriptions,100000.0,documents,data/corpus_manifest.csv,
+Corpus,Synthetic CVs,9989.0,documents,data/corpus_manifest.csv,
+Corpus,Source-reported 2026 share,0.5455090963641819,fraction,data/corpus_manifest.csv,"Source-reported, not independently verified"
+Corpus,Conservative 2026 share,0.48980352580712616,fraction,data/corpus_manifest.csv,Source-reported 2026 and no detected date flags; not independent publisher verification
+Corpus,Privacy-flagged documents,8412.0,documents,data/corpus_manifest.csv,"Heuristic flags, not exhaustive privacy review"
+Splits,Duplicate groups,99854.0,groups,data/splits/document_split_assignments.csv,Approximate near-duplicate grouping
+Chunking,fixed_size,469373.0,chunks,results/chunking/chunking_report.json,
+Chunking,section_based,562932.0,chunks,results/chunking/chunking_report.json,
+Indexing,Total indexed chunks,1032305.0,chunks,results/retrieval/full_corpus_index_statistics.csv,
+Indexing,Reused embeddings,208821.0,chunks,results/retrieval/full_corpus_index_statistics.csv,
+Indexing,Recorded embedding time,32629.427318699145,seconds,results/retrieval/full_corpus_index_statistics.csv,"Sum of recorded part timings, not overall wall clock"
+Retrieval,dev/current_pair/recall_at_5,1.0,fraction,results/retrieval_evaluation/development_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,dev/current_pair/span_recall_at_5,1.0,fraction,results/retrieval_evaluation/development_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,dev/current_pair/mrr_at_20,0.8937499999999999,fraction,results/retrieval_evaluation/development_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,dev/current_pair/ndcg_at_10,0.9148585078245374,fraction,results/retrieval_evaluation/development_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,dev/corpus_split/recall_at_5,0.3333333333333333,fraction,results/retrieval_evaluation/development_metrics.csv,section_based/hybrid; development-frozen winner
+Retrieval,dev/corpus_split/span_recall_at_5,0.3333333333333333,fraction,results/retrieval_evaluation/development_metrics.csv,section_based/hybrid; development-frozen winner
+Retrieval,dev/corpus_split/mrr_at_20,0.2576388888888889,fraction,results/retrieval_evaluation/development_metrics.csv,section_based/hybrid; development-frozen winner
+Retrieval,dev/corpus_split/ndcg_at_10,0.28544463074844745,fraction,results/retrieval_evaluation/development_metrics.csv,section_based/hybrid; development-frozen winner
+Retrieval,test/current_pair/recall_at_5,1.0,fraction,results/retrieval_evaluation/test_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,test/current_pair/span_recall_at_5,1.0,fraction,results/retrieval_evaluation/test_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,test/current_pair/mrr_at_20,0.8159722222222222,fraction,results/retrieval_evaluation/test_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,test/current_pair/ndcg_at_10,0.8631772949792557,fraction,results/retrieval_evaluation/test_metrics.csv,fixed_size/dense; development-frozen winner
+Retrieval,test/corpus_split/recall_at_5,0.1875,fraction,results/retrieval_evaluation/test_metrics.csv,section_based/hybrid; development-frozen winner
+Retrieval,test/corpus_split/span_recall_at_5,0.1875,fraction,results/retrieval_evaluation/test_metrics.csv,section_based/hybrid; development-frozen winner
+Retrieval,test/corpus_split/mrr_at_20,0.14526862026862028,fraction,results/retrieval_evaluation/test_metrics.csv,section_based/hybrid; development-frozen winner
+Retrieval,test/corpus_split/ndcg_at_10,0.1545669111909831,fraction,results/retrieval_evaluation/test_metrics.csv,section_based/hybrid; development-frozen winner
+Baseline,test_cases,40.0,cases,results/baseline/baseline_report.json,
+Baseline,valid_outputs,39.0,cases,results/baseline/baseline_report.json,
+Baseline,failed_outputs,1.0,cases,results/baseline/baseline_report.json,
+Baseline,route_accuracy,0.925,fraction,results/baseline/baseline_report.json,
+Baseline,route_accuracy_valid_outputs_only,0.9487179487179487,fraction,results/baseline/baseline_report.json,
+Baseline,first_attempt_structural_acceptance,0.725,fraction,results/baseline/baseline_report.json,
+Baseline,final_structural_acceptance,0.975,fraction,results/baseline/baseline_report.json,
+Baseline,logged_test_total_tokens,210787.0,tokens,results/baseline/baseline_report.json,
+Baseline,total_logged_test_api_latency_seconds,254.081479700013,seconds,results/baseline/baseline_report.json,

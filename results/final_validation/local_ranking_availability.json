@@ -1,0 +1,17 @@
+[
+  {
+    "path": "results/retrieval/development_rankings.jsonl",
+    "available_locally": true,
+    "sha256": "0a97ccd3a84a59e4146b8847721fcfc662057c0cdd1177f7fa136b2c53537d74"
+  },
+  {
+    "path": "results/retrieval/development_corpus_rankings.jsonl",
+    "available_locally": true,
+    "sha256": "07d2ff32bc4768abf6fbfabdf9f2746c8faa5679e40e21e90377d241d46ac794"
+  },
+  {
+    "path": "results/retrieval_evaluation/test_rankings.jsonl",
+    "available_locally": true,
+    "sha256": "1a6a950a243ff933ee4125e3b3907974a3ab4728d4537fe4bc84d1e16ef2497e"
+  }
+]

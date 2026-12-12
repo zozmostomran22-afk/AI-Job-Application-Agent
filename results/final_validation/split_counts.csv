@@ -1,0 +1,5 @@
+split,cv,job_description
+dev,999,10000
+model_test,999,10000
+train,6992,70000
+workflow_test,999,10000
