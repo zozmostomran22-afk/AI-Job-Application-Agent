@@ -1,0 +1,5 @@
+case_id,prompt_version,accepted,route,requirements,letter_sentences,logged_attempts,validation_failures,logged_tokens,logged_latency_seconds
+BASE_DEV_01,v1,True,completed,5.0,6.0,3,2,12133,16.451496900001075
+BASE_DEV_02,v1,False,,,,6,6,31120,40.09227100000862
+BASE_DEV_01,v2,True,completed,4.0,5.0,2,1,8628,10.67096180000226
+BASE_DEV_02,v2,False,,,,6,6,34472,45.670034400005534

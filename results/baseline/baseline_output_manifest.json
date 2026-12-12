@@ -1,0 +1,61 @@
+{
+  "configuration_sha256": "4c1fd056a0303350b52ebc526194b3b04bad89e7b248701aaa9aba1e52c877a8",
+  "total_cases": 40,
+  "valid_outputs": 39,
+  "failed_outputs": 1,
+  "output_hashes": {
+    "WF_001": "1ab622cbbeadfdd12a176e898355956f023bb91baf2f5d01a9a1ff0cb27fa901",
+    "WF_002": "f71d31070493663200164801f54b2061d0084ed65284316d9ef81fd652041157",
+    "WF_003": "eeb7fd6b1f34c10d9fdfe2e6601b827133a7bc1ab52e5ece3482181d1a11e876",
+    "WF_004": "b02d2d1c3b99728eda13ba073e6d3d76c3fc5018a9c51bf955dfe297a458c235",
+    "WF_005": "2ca291536bf5d7d49ff2c9b9e6e0e3af919db59564f574208e606932741ccc06",
+    "WF_006": "f20f1c313f9096905b5d3c0f2f0586e4efc26cf5f7aeefce38d6ba1d0467c840",
+    "WF_007": "41cf8ce66892f6eaf78feba0e7b3b4e0196f25cbb57edc6cca2752cf8773105c",
+    "WF_008": "ae6d1e2f869e8ad26eb047caf3286784d3cdc34e2ca4eb2b0a55730853c5d3dd",
+    "WF_009": "3b748e3c2979f938e6d4b96298ec0ae7638ecd84c04d0854ad638591c90d65b0",
+    "WF_010": "ffa07cd192313fd3ecaccc5db739d5ee6b3faf28668894c66e0a6b6713b4560d",
+    "WF_011": "202ced84af62440cfe5feb80a3c9619a7d3bbe14cb872bdbba2123c9e685bf24",
+    "WF_012": "b89926fecf47d052193265ed35807f18af2cc579d1876d1aea9be087c9bddf22",
+    "WF_013": "f396dc0e09fd63bd2ac5ecde6f4eb7fff9e4382da747c6795d62fc1eead4c232",
+    "WF_014": "047992df538193781198aca90f74977bd4b06f7d279b661300b4c3ce3de33e64",
+    "WF_015": "6cc612a6ebbf6b349a246a457713c5c0bab871b9e19063b74beef11ad97eb07a",
+    "WF_016": "ef68165cfa3cc6ec75376e550dc12fcc4194017d65b59c35309fb6382b5c5c57",
+    "WF_017": "afd8f6b4809a967dbb830fd2d4f777dd34dad391b0d18b02befe5ba5277fd040",
+    "WF_018": "b1b1663528dc6f6cca7bc415a62a98d89b111373ca927ce20ff88716d60aa5b4",
+    "WF_019": "1d459e8573d656e8dd142cc0f6e7a215451483af2a20e51f243dd327f56f48a3",
+    "WF_020": "88237bcf4305068e6e5ad5f401ade48788810785d860d4243fd5b7a72b3c21c2",
+    "WF_021": "198d779f9d3408b238e871fb2618a7f87b03454fa2b3bd0d2b0d80a09bcafa74",
+    "WF_022": "97e1103b832f85bd5414a8130b8508e8b306a78c3d2f4f615070bf31b4bb7cdd",
+    "WF_023": "08351a0caee329d29629d01eba3d9d75a3f3f610939a1c2447cf2bbe10b53bc5",
+    "WF_024": "b4371b03e6f4e80a6e554ba0e98b75a7fede94240c4745fc50735da120de475a",
+    "WF_025": "385e32f518328dc55f79a467c374020d196dad62ffd6317460bff67f35d64d98",
+    "WF_026": "fdb14136af12a79519b3f3be3969af2fa0c2406c640648fa5129c85efc4fa381",
+    "WF_027": "bbae614f4fc97b5ae8024ea5a758829e903e11f0ca5c2097436c4d37c1c6126d",
+    "WF_028": "ab1fbd4e09eabe9b53c4ee7dd87085c85dbc8d4f608e016fdb343b0e7deb1203",
+    "WF_029": "f9bb03465aab7e0cd52399134dee9f4fcff81c802bf4f78ae64ff22903b10311",
+    "WF_030": "f9a7ca646f0bfe6be46663fd6cd4049dd69dc13cc32a0afd3dfbcb1c8eb4e2dc",
+    "WF_031": "43036f18753a387d7a0ec412a23597db8829ac0bfc2152ceae96692a5b722c08",
+    "WF_032": "ce1cf9950cf000d08f7278025f59d9f31bb42152e22f04dc7be99bbccc8e92bb",
+    "WF_033": "58592637f204f569eab969aa23aba3e5e61eb3193d1e4f663bd6022e46239b7d",
+    "WF_034": "d11b396fbd938f588f629e8dede0fc9825525cda42653b1ec1abe32a7b32e726",
+    "WF_035": "d64cddbbaa94badf99ad0726994c9694e6c109febf3818073fd5af672bccc659",
+    "WF_036": "3d762be4f41b5d7b0494227adcd49bb80a32ccee4230f5c6a3207b9b479e0860",
+    "WF_037": "3d7be65460d3352bd86289381b1660207e67e69ea1c11ae32968174e43c90732",
+    "WF_038": "3d7be65460d3352bd86289381b1660207e67e69ea1c11ae32968174e43c90732",
+    "WF_039": null,
+    "WF_040": "6a4c26c0b7f8ebefa4051929ef1cb5f3f8fe0af4dbb629a5ea4645fc668b1efa"
+  },
+  "failed_case_ids": [
+    "WF_039"
+  ],
+  "failure_details": {
+    "WF_039": {
+      "status": "validation_failed",
+      "reason": "Message and disclaimer required.",
+      "observed_diagnostic_route": "out_of_scope",
+      "invalid_field": "disclaimer",
+      "failure_type": "local_validation_error",
+      "diagnostic_source": "Observed diagnostic cell output"
+    }
+  }
+}

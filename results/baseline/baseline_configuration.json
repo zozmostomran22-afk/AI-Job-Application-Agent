@@ -1,0 +1,40 @@
+{
+  "stage": "08_Baseline",
+  "settings": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "max_completion_tokens": 4200,
+    "reasoning_effort": "low",
+    "max_attempts_per_batch": 3,
+    "min_interval_seconds": 61.0,
+    "temperature": 0,
+    "schema_sha256": "a8e1e967ecc8e5cfcc4adbe93ad9cedeea8732ecd63f14eb6954097fdf18b452",
+    "validator_sha256": "e3f1533193ea8aaa37c0adee8ddef412835a29d44d89ac307060bfa883aa3a58",
+    "source_chunk_configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2",
+    "source_mode": "all_supplied_fixed_chunks_no_retrieval",
+    "repair_policy": "v3 deterministic source span IDs; strict final citation validation",
+    "wire_schema_sha256": "584ea44cbacd4e7663a714b32fab779aa86718f1a0f159c643f2356fb0c10ddc",
+    "span_resolver_sha256": "52028fd8b72c35a907c22173818dc880fa110fe940aacc653114040120151845"
+  },
+  "final_prompt_version": "v3",
+  "prompt_hashes": {
+    "v1": "47ca2216d2db2ca219aacee6e1929c1c3942f506ede7fe4cac60ff1c3b2588fc",
+    "v2": "ad4d272490f9f7dd354995dd28e145c73d5793a214890d8dac7e1da1114c215a",
+    "v3": "4c893a6348dd6c64f52e006ef62d7a1c257e10554d20490b2539fa29791fa6f9"
+  },
+  "pilot_input_hash": "cc0c286fc35fbdd763561c35665f4706f3ea9d9eef4cb298f5fdd43770330913",
+  "pilot_fingerprints": [
+    "6c4395c17cbd9ea782375c930b66bebcc9f1cda23430334bb8f365e129130668",
+    "63f6d313a852ed32a2ca71f4e658867d9b3ed809fa3dcdd81b43083d5e304270"
+  ],
+  "selection_rule": "V3 selected after V1/V2 development citation failures; deterministic span ID protocol; no test-driven selection",
+  "retrieval_selection_sha256": "dcca4d03fa82bc585c5dd84fb2568f9751a89ad102d91b89a8e38214b61273a4",
+  "reference_policy": "No test references or expected outputs supplied to generator",
+  "software_versions": {
+    "openai": "3.66.0",
+    "pydantic": "2.14.4",
+    "pandas": "3.1.2",
+    "pyarrow": "26.0.1"
+  },
+  "configuration_sha256": "4c1fd056a0303350b52ebc526194b3b04bad89e7b248701aaa9aba1e52c877a8"
+}

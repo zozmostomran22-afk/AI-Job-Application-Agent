@@ -1,0 +1,8 @@
+{
+  "revision": 2,
+  "change": "Targeted citation error feedback",
+  "previous_log_records": 22,
+  "strict_validator_changed": false,
+  "original_prompts_changed": false,
+  "checkpoint_fingerprints_changed": false
+}

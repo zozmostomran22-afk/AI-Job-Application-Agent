@@ -1,0 +1,12 @@
+{
+  "revision": 1,
+  "original_completion_cap": 4200,
+  "reduced_completion_cap": 1800,
+  "reason": "HTTP 413 request size constraint",
+  "model_changed": false,
+  "prompt_changed": false,
+  "source_documents_truncated": false,
+  "previous_checkpoints_preserved": true,
+  "effective_budget_logged_per_request": true,
+  "stop_if_reduced_budget_truncates_output": true
+}

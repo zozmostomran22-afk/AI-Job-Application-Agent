@@ -1,0 +1,7 @@
+case_type,cases,valid_outputs,route_accuracy,first_attempt_acceptance,final_structural_acceptance,mean_requirements,mean_logged_tokens,mean_logged_api_latency_seconds,failed_outputs
+missing_cv,1,1,1.0,1.0,1.0,0.0,3111.0,0.7431758000020636,0
+missing_job_description,1,1,0.0,1.0,1.0,0.0,1459.0,0.8524173999976483,0
+normal,24,24,0.9583333333333334,0.7916666666666666,1.0,9.166666666666666,5740.333333333333,6.9283537833337805,0
+out_of_scope,4,3,0.75,0.0,0.75,0.0,4891.0,5.812153400003808,1
+role_mismatch,8,8,1.0,0.75,1.0,7.875,5436.75,6.977204774999336,0
+short_job_description,2,2,1.0,1.0,1.0,3.5,2695.5,3.569571949996316,0

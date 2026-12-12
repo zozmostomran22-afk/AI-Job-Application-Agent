@@ -1,0 +1,17 @@
+{
+  "revision": 3,
+  "scope": "uncached v3 workflow cases only",
+  "wire_format": "compact_pairs",
+  "long_input_characters": 18000,
+  "initial_normal_cap": 4200,
+  "initial_long_cap": 3000,
+  "min_cap": 1800,
+  "max_cap": 6000,
+  "cap_step": 600,
+  "max_attempts_per_case_per_run": 4,
+  "no_source_truncation": true,
+  "no_model_change": true,
+  "strict_schema_and_citation_validation": true,
+  "preserve_existing_checkpoints": true,
+  "reason": "Technical request-size and structured-output recovery; no reference labels used."
+}

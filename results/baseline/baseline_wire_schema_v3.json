@@ -1,0 +1,176 @@
+{
+  "$defs": {
+    "Citation": {
+      "additionalProperties": false,
+      "properties": {
+        "span_id": {
+          "type": "string",
+          "title": "Span Id"
+        }
+      },
+      "required": [
+        "span_id"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "LetterSentence": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "citations"
+      ],
+      "title": "LetterSentence",
+      "type": "object"
+    },
+    "Requirement": {
+      "additionalProperties": false,
+      "properties": {
+        "requirement": {
+          "title": "Requirement",
+          "type": "string"
+        },
+        "importance": {
+          "enum": [
+            "mandatory",
+            "preferred",
+            "unspecified"
+          ],
+          "title": "Importance",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "Matched",
+            "Partial Match",
+            "Missing Evidence",
+            "Not Satisfied"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "job_evidence": {
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "title": "Job Evidence",
+          "type": "array"
+        },
+        "cv_evidence": {
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "title": "Cv Evidence",
+          "type": "array"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "suggested_action": {
+          "title": "Suggested Action",
+          "type": "string"
+        }
+      },
+      "required": [
+        "requirement",
+        "importance",
+        "status",
+        "job_evidence",
+        "cv_evidence",
+        "reason",
+        "suggested_action"
+      ],
+      "title": "Requirement",
+      "type": "object"
+    },
+    "VerificationItem": {
+      "additionalProperties": false,
+      "properties": {
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "citations": {
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "question",
+        "citations"
+      ],
+      "title": "VerificationItem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "route": {
+      "enum": [
+        "completed",
+        "missing_cv",
+        "missing_job_description",
+        "out_of_scope",
+        "insufficient_information"
+      ],
+      "title": "Route",
+      "type": "string"
+    },
+    "message": {
+      "title": "Message",
+      "type": "string"
+    },
+    "requirements": {
+      "items": {
+        "$ref": "#/$defs/Requirement"
+      },
+      "title": "Requirements",
+      "type": "array"
+    },
+    "cover_letter": {
+      "items": {
+        "$ref": "#/$defs/LetterSentence"
+      },
+      "title": "Cover Letter",
+      "type": "array"
+    },
+    "claims_to_verify": {
+      "items": {
+        "$ref": "#/$defs/VerificationItem"
+      },
+      "title": "Claims To Verify",
+      "type": "array"
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "type": "string"
+    }
+  },
+  "required": [
+    "route",
+    "message",
+    "requirements",
+    "cover_letter",
+    "claims_to_verify",
+    "disclaimer"
+  ],
+  "title": "BaselineOutput",
+  "type": "object"
+}

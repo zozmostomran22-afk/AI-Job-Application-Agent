@@ -1,0 +1,104 @@
+{
+  "stage": "08_Baseline",
+  "status": "completed",
+  "generation_status": "completed_with_validation_failure",
+  "configuration_sha256": "4c1fd056a0303350b52ebc526194b3b04bad89e7b248701aaa9aba1e52c877a8",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_version": "v3",
+  "baseline_type": "single_llm_full_supplied_documents_no_retrieval_no_agents",
+  "test_cases": 40,
+  "valid_outputs": 39,
+  "failed_outputs": 1,
+  "failed_case_ids": [
+    "WF_039"
+  ],
+  "failure_details": {
+    "WF_039": {
+      "status": "validation_failed",
+      "reason": "Message and disclaimer required.",
+      "observed_diagnostic_route": "out_of_scope",
+      "invalid_field": "disclaimer",
+      "failure_type": "local_validation_error",
+      "diagnostic_source": "Observed diagnostic cell output"
+    }
+  },
+  "generation_success_rate": 0.975,
+  "generation_failure_rate": 0.025,
+  "pilot_cases": 2,
+  "pilot_outputs": 2,
+  "historical_pilot_versions": [
+    "v1",
+    "v2"
+  ],
+  "citation_protocol": "v3 source span IDs resolved to exact source text",
+  "route_accuracy": 0.925,
+  "route_accuracy_denominator": 40,
+  "route_accuracy_valid_outputs_only": 0.9487179487179487,
+  "route_accuracy_valid_outputs_denominator": 39,
+  "first_attempt_structural_acceptance": 0.725,
+  "final_structural_acceptance": 0.975,
+  "citations_checked": 890,
+  "valid_exact_citations": 890,
+  "citation_membership_and_exact_quote_rate": 1.0,
+  "reference_requirements_total": 267,
+  "logged_test_requests_started": 64,
+  "logged_test_validation_failures": 18,
+  "logged_test_api_errors": 6,
+  "logged_test_rate_limits": 1,
+  "logged_test_requests_with_usage": 57,
+  "logged_test_input_tokens": 142349,
+  "logged_test_output_tokens": 68438,
+  "logged_test_total_tokens": 210787,
+  "total_logged_test_api_latency_seconds": 254.081479700013,
+  "mean_logged_test_api_latency_seconds_per_case": 6.3520369925003255,
+  "mean_accepted_call_latency_seconds": 4.668649364102189,
+  "logged_all_pilot_and_test_total_tokens": 307187,
+  "paid_api_cost_usd": 0.0,
+  "cost_basis": "User-confirmed free tier; no paid fallback. Billing not independently verified.",
+  "api_credentials_changed_during_execution": true,
+  "corpus_embeddings_recomputed": 0,
+  "reference_status": "AI-annotated, human review pending",
+  "reference_dataset_sha256": "5ad1c248fab31cc71bf31c61ed8d069fb80c82d82ec39b3aa25dcf26558f0a47",
+  "semantic_judging_status": "pending final evaluation",
+  "execution_amendments": {
+    "baseline_repair_revision.json": {
+      "sha256": "62d1a387d35c1571ad03828873e19ece437fb0ae9579c39e8479aac6af82706a"
+    },
+    "baseline_completion_budget_overrides.json": {
+      "sha256": "56392c38edbf4dd7763e3fe07205b689a6ba9d977dd3562201c75f0dc47483c3"
+    },
+    "baseline_completion_budget_policy.json": {
+      "sha256": "f6e4ac23b6a9c9f43cf946ed36e405ba47d26d95e69f950500193d5910cc83ff"
+    },
+    "baseline_compact_input_policy.json": {
+      "sha256": "c1305adc3acf63276f97a89657f396a521734ea552ecbcc4f9287e949d37dfbd"
+    },
+    "baseline_adaptive_policy.json": {
+      "sha256": "e453321ad6ea823efed669d1d624e6fa4c3824509d53f14bd5dcc2a0ce476b5d"
+    },
+    "baseline_adaptive_preflight.json": {
+      "sha256": "2c6b5e398c7184b783e0675240cf4a01caa527c47be4bf6c79308788020e94e2"
+    }
+  },
+  "execution_settings_identical_for_all_cases": false,
+  "failed_cases_excluded_from_evaluation": false,
+  "evaluation_api_requests": 0,
+  "limitations": [
+    "Small test set with AI-generated references.",
+    "One test case failed structural validation after repeated recovery attempts.",
+    "WF_039 was correctly routed in the observed diagnostic response, but its disclaimer was empty. It is counted as an unsuccessful end-to-end output.",
+    "Failed generation remains in the denominator of all-case routing and structural metrics.",
+    "Citation checks establish source membership and exact quotation, not semantic entailment or claim completeness.",
+    "Citation rates are calculated over citations in accepted outputs only.",
+    "First-pass and repaired outputs are distinguished.",
+    "Request representation, completion budgets and repair instructions were amended during test execution to address technical failures.",
+    "Previously accepted checkpoints were preserved. Not all cases used identical execution settings.",
+    "Logged latency excludes quota waiting and pacing.",
+    "Requests without returned usage may not have recorded token counts.",
+    "API credentials changed during resumed execution; account and billing details were not independently verified.",
+    "Full-document no-RAG baseline uses supplied documents, not closed-book generation.",
+    "No semantic verifier agent was used.",
+    "Semantic correctness and human evaluation remain pending."
+  ]
+}

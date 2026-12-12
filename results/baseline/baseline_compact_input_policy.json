@@ -1,0 +1,17 @@
+{
+  "revision": 2,
+  "supersedes_previous_budget_policy": true,
+  "case_overrides": {
+    "WF_016": {
+      "max_completion_tokens": 3000
+    }
+  },
+  "default_completion_cap": 4200,
+  "standard_input_characters": 23751,
+  "compact_input_characters": 20265,
+  "source_content_preserved": true,
+  "model_changed": false,
+  "prompt_changed": false,
+  "strict_validation_changed": false,
+  "previous_checkpoints_preserved": true
+}

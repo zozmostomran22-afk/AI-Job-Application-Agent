@@ -1,0 +1,245 @@
+{
+  "policy_revision": 3,
+  "cases": [
+    {
+      "case_id": "WF_001",
+      "cached_at_preflight": true,
+      "compact_input_characters": 12129,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_002",
+      "cached_at_preflight": true,
+      "compact_input_characters": 8183,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_003",
+      "cached_at_preflight": true,
+      "compact_input_characters": 5437,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_004",
+      "cached_at_preflight": true,
+      "compact_input_characters": 6059,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_005",
+      "cached_at_preflight": true,
+      "compact_input_characters": 7474,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_006",
+      "cached_at_preflight": true,
+      "compact_input_characters": 9890,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_007",
+      "cached_at_preflight": true,
+      "compact_input_characters": 2882,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_008",
+      "cached_at_preflight": true,
+      "compact_input_characters": 9095,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_009",
+      "cached_at_preflight": true,
+      "compact_input_characters": 6227,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_010",
+      "cached_at_preflight": true,
+      "compact_input_characters": 5266,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_011",
+      "cached_at_preflight": true,
+      "compact_input_characters": 7792,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_012",
+      "cached_at_preflight": true,
+      "compact_input_characters": 4990,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_013",
+      "cached_at_preflight": true,
+      "compact_input_characters": 8484,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_014",
+      "cached_at_preflight": true,
+      "compact_input_characters": 4916,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_015",
+      "cached_at_preflight": true,
+      "compact_input_characters": 7530,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_016",
+      "cached_at_preflight": true,
+      "compact_input_characters": 20265,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_017",
+      "cached_at_preflight": true,
+      "compact_input_characters": 8143,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_018",
+      "cached_at_preflight": true,
+      "compact_input_characters": 14129,
+      "planned_initial_completion_cap": null
+    },
+    {
+      "case_id": "WF_019",
+      "cached_at_preflight": false,
+      "compact_input_characters": 5147,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_020",
+      "cached_at_preflight": false,
+      "compact_input_characters": 16023,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_021",
+      "cached_at_preflight": false,
+      "compact_input_characters": 8935,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_022",
+      "cached_at_preflight": false,
+      "compact_input_characters": 4017,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_023",
+      "cached_at_preflight": false,
+      "compact_input_characters": 3709,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_024",
+      "cached_at_preflight": false,
+      "compact_input_characters": 3779,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_025",
+      "cached_at_preflight": false,
+      "compact_input_characters": 6409,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_026",
+      "cached_at_preflight": false,
+      "compact_input_characters": 7011,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_027",
+      "cached_at_preflight": false,
+      "compact_input_characters": 6401,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_028",
+      "cached_at_preflight": false,
+      "compact_input_characters": 6087,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_029",
+      "cached_at_preflight": false,
+      "compact_input_characters": 9614,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_030",
+      "cached_at_preflight": false,
+      "compact_input_characters": 5786,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_031",
+      "cached_at_preflight": false,
+      "compact_input_characters": 7348,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_032",
+      "cached_at_preflight": false,
+      "compact_input_characters": 6903,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_033",
+      "cached_at_preflight": false,
+      "compact_input_characters": 1566,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_034",
+      "cached_at_preflight": false,
+      "compact_input_characters": 1710,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_035",
+      "cached_at_preflight": false,
+      "compact_input_characters": 8978,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_036",
+      "cached_at_preflight": false,
+      "compact_input_characters": 993,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_037",
+      "cached_at_preflight": false,
+      "compact_input_characters": 101,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_038",
+      "cached_at_preflight": false,
+      "compact_input_characters": 104,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_039",
+      "cached_at_preflight": false,
+      "compact_input_characters": 103,
+      "planned_initial_completion_cap": 4200
+    },
+    {
+      "case_id": "WF_040",
+      "cached_at_preflight": false,
+      "compact_input_characters": 100,
+      "planned_initial_completion_cap": 4200
+    }
+  ]
+}
