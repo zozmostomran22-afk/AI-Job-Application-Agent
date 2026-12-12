@@ -1,0 +1,48 @@
+{"query_id": "RET_TEST_001", "strategy": "fixed_size", "target_document_id": "CV_EN_R_003081", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_003081::fixed_size::00000"]}
+{"query_id": "RET_TEST_002", "strategy": "fixed_size", "target_document_id": "JD_EN_8cc561aa49437e40", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_8cc561aa49437e40::fixed_size::00000"]}
+{"query_id": "RET_TEST_003", "strategy": "fixed_size", "target_document_id": "CV_EN_R_002864", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_002864::fixed_size::00000"]}
+{"query_id": "RET_TEST_004", "strategy": "fixed_size", "target_document_id": "JD_EN_5796eebedb265e22", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_5796eebedb265e22::fixed_size::00000"]}
+{"query_id": "RET_TEST_005", "strategy": "fixed_size", "target_document_id": "CV_EN_R_001176", "reference_span_count": 2, "relevant_chunk_ids": ["CV_EN_R_001176::fixed_size::00000"]}
+{"query_id": "RET_TEST_006", "strategy": "fixed_size", "target_document_id": "JD_EN_30942a72ee1bcd65", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_30942a72ee1bcd65::fixed_size::00004"]}
+{"query_id": "RET_TEST_007", "strategy": "fixed_size", "target_document_id": "CV_EN_R_006838", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_006838::fixed_size::00000"]}
+{"query_id": "RET_TEST_008", "strategy": "fixed_size", "target_document_id": "JD_EN_c3ab05f57af07ee8", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_c3ab05f57af07ee8::fixed_size::00002"]}
+{"query_id": "RET_TEST_009", "strategy": "fixed_size", "target_document_id": "CV_EN_R_000535", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_000535::fixed_size::00000"]}
+{"query_id": "RET_TEST_010", "strategy": "fixed_size", "target_document_id": "JD_EN_79eccf5905a4be88", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_79eccf5905a4be88::fixed_size::00003"]}
+{"query_id": "RET_TEST_011", "strategy": "fixed_size", "target_document_id": "CV_EN_R_009694", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_009694::fixed_size::00000"]}
+{"query_id": "RET_TEST_012", "strategy": "fixed_size", "target_document_id": "JD_EN_c658991af54c9fc6", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_c658991af54c9fc6::fixed_size::00002", "JD_EN_c658991af54c9fc6::fixed_size::00003"]}
+{"query_id": "RET_TEST_013", "strategy": "fixed_size", "target_document_id": "CV_EN_R_003152", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_003152::fixed_size::00000"]}
+{"query_id": "RET_TEST_014", "strategy": "fixed_size", "target_document_id": "JD_EN_a295aa6b3536ea66", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_a295aa6b3536ea66::fixed_size::00001"]}
+{"query_id": "RET_TEST_015", "strategy": "fixed_size", "target_document_id": "CV_EN_R_001167", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_001167::fixed_size::00000"]}
+{"query_id": "RET_TEST_016", "strategy": "fixed_size", "target_document_id": "JD_EN_6f1c62eb39a09171", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_6f1c62eb39a09171::fixed_size::00013"]}
+{"query_id": "RET_TEST_017", "strategy": "fixed_size", "target_document_id": "CV_EN_R_007739", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_007739::fixed_size::00000"]}
+{"query_id": "RET_TEST_018", "strategy": "fixed_size", "target_document_id": "JD_EN_3e0c4a30ed440d7d", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_3e0c4a30ed440d7d::fixed_size::00002"]}
+{"query_id": "RET_TEST_019", "strategy": "fixed_size", "target_document_id": "CV_EN_R_002559", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_002559::fixed_size::00000"]}
+{"query_id": "RET_TEST_020", "strategy": "fixed_size", "target_document_id": "JD_EN_83d057b456d4601d", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_83d057b456d4601d::fixed_size::00008"]}
+{"query_id": "RET_TEST_021", "strategy": "fixed_size", "target_document_id": "CV_EN_R_000480", "reference_span_count": 2, "relevant_chunk_ids": ["CV_EN_R_000480::fixed_size::00000"]}
+{"query_id": "RET_TEST_022", "strategy": "fixed_size", "target_document_id": "JD_EN_7e3a76ba22a42f8a", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_7e3a76ba22a42f8a::fixed_size::00001"]}
+{"query_id": "RET_TEST_023", "strategy": "fixed_size", "target_document_id": "CV_EN_R_002908", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_002908::fixed_size::00000"]}
+{"query_id": "RET_TEST_024", "strategy": "fixed_size", "target_document_id": "JD_EN_8208c0ae90f20cd4", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_8208c0ae90f20cd4::fixed_size::00000", "JD_EN_8208c0ae90f20cd4::fixed_size::00001"]}
+{"query_id": "RET_TEST_001", "strategy": "section_based", "target_document_id": "CV_EN_R_003081", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_003081::section_based::00002"]}
+{"query_id": "RET_TEST_002", "strategy": "section_based", "target_document_id": "JD_EN_8cc561aa49437e40", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_8cc561aa49437e40::section_based::00000"]}
+{"query_id": "RET_TEST_003", "strategy": "section_based", "target_document_id": "CV_EN_R_002864", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_002864::section_based::00001"]}
+{"query_id": "RET_TEST_004", "strategy": "section_based", "target_document_id": "JD_EN_5796eebedb265e22", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_5796eebedb265e22::section_based::00000"]}
+{"query_id": "RET_TEST_005", "strategy": "section_based", "target_document_id": "CV_EN_R_001176", "reference_span_count": 2, "relevant_chunk_ids": ["CV_EN_R_001176::section_based::00001", "CV_EN_R_001176::section_based::00002"]}
+{"query_id": "RET_TEST_006", "strategy": "section_based", "target_document_id": "JD_EN_30942a72ee1bcd65", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_30942a72ee1bcd65::section_based::00006"]}
+{"query_id": "RET_TEST_007", "strategy": "section_based", "target_document_id": "CV_EN_R_006838", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_006838::section_based::00002"]}
+{"query_id": "RET_TEST_008", "strategy": "section_based", "target_document_id": "JD_EN_c3ab05f57af07ee8", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_c3ab05f57af07ee8::section_based::00002"]}
+{"query_id": "RET_TEST_009", "strategy": "section_based", "target_document_id": "CV_EN_R_000535", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_000535::section_based::00001"]}
+{"query_id": "RET_TEST_010", "strategy": "section_based", "target_document_id": "JD_EN_79eccf5905a4be88", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_79eccf5905a4be88::section_based::00003"]}
+{"query_id": "RET_TEST_011", "strategy": "section_based", "target_document_id": "CV_EN_R_009694", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_009694::section_based::00001"]}
+{"query_id": "RET_TEST_012", "strategy": "section_based", "target_document_id": "JD_EN_c658991af54c9fc6", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_c658991af54c9fc6::section_based::00004"]}
+{"query_id": "RET_TEST_013", "strategy": "section_based", "target_document_id": "CV_EN_R_003152", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_003152::section_based::00002"]}
+{"query_id": "RET_TEST_014", "strategy": "section_based", "target_document_id": "JD_EN_a295aa6b3536ea66", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_a295aa6b3536ea66::section_based::00002"]}
+{"query_id": "RET_TEST_015", "strategy": "section_based", "target_document_id": "CV_EN_R_001167", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_001167::section_based::00000"]}
+{"query_id": "RET_TEST_016", "strategy": "section_based", "target_document_id": "JD_EN_6f1c62eb39a09171", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_6f1c62eb39a09171::section_based::00014"]}
+{"query_id": "RET_TEST_017", "strategy": "section_based", "target_document_id": "CV_EN_R_007739", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_007739::section_based::00001"]}
+{"query_id": "RET_TEST_018", "strategy": "section_based", "target_document_id": "JD_EN_3e0c4a30ed440d7d", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_3e0c4a30ed440d7d::section_based::00005"]}
+{"query_id": "RET_TEST_019", "strategy": "section_based", "target_document_id": "CV_EN_R_002559", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_002559::section_based::00001"]}
+{"query_id": "RET_TEST_020", "strategy": "section_based", "target_document_id": "JD_EN_83d057b456d4601d", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_83d057b456d4601d::section_based::00010"]}
+{"query_id": "RET_TEST_021", "strategy": "section_based", "target_document_id": "CV_EN_R_000480", "reference_span_count": 2, "relevant_chunk_ids": ["CV_EN_R_000480::section_based::00001", "CV_EN_R_000480::section_based::00002"]}
+{"query_id": "RET_TEST_022", "strategy": "section_based", "target_document_id": "JD_EN_7e3a76ba22a42f8a", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_7e3a76ba22a42f8a::section_based::00001"]}
+{"query_id": "RET_TEST_023", "strategy": "section_based", "target_document_id": "CV_EN_R_002908", "reference_span_count": 1, "relevant_chunk_ids": ["CV_EN_R_002908::section_based::00002"]}
+{"query_id": "RET_TEST_024", "strategy": "section_based", "target_document_id": "JD_EN_8208c0ae90f20cd4", "reference_span_count": 1, "relevant_chunk_ids": ["JD_EN_8208c0ae90f20cd4::section_based::00000", "JD_EN_8208c0ae90f20cd4::section_based::00001"]}
