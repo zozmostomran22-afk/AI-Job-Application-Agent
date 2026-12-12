@@ -1,0 +1,3 @@
+strategy,chunks,parquet_size_MB,estimated_dense_float32_MB_384d
+fixed_size,469373,7.52,720.96
+section_based,562932,8.78,864.66

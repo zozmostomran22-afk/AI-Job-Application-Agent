@@ -1,0 +1,36 @@
+{
+  "tokenizer_model": "BAAI/bge-small-en-v1.5",
+  "tokenizer_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "tokenizer_sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+  "tokenizers_version": "0.23.3",
+  "max_content_tokens": 192,
+  "target_overlap_tokens": 32,
+  "strategies": [
+    "fixed_size",
+    "section_based"
+  ],
+  "batch_size": 256,
+  "seed": 42,
+  "module_sha256": "60db93df4c4be6c32d400967786d662f6a8105a9dfea6e01559cdafdfa494ff4",
+  "schema_sha256": "f96e1721f540cb474a69343479c1d1e914c2f92cefb6c97c452a774b59e58556",
+  "split_assignments_sha256": "9750ec167dfb1802eb3f2dddf457420d2f12e5acc85da2e468a5e970bd0fe6f0",
+  "manifest_sha256": "d9d459e4154303885f69ee17d74992e388f6b7496f61b1c6945fa9a77a19bd2f",
+  "source_hashes": {
+    "jobs_part_01": "783c458b7916a963b571b89f0bd822a6c52422560b834c1eebf086f3029536d7",
+    "jobs_part_02": "14348c0b9ea476c1bffb81d235095c65e5aa49243719f922caa16a0e745def3e",
+    "jobs_part_03": "534ca1d60879c8492d019474de00218c7e0a1995b36f781f3cda4bfbab020d19",
+    "jobs_part_04": "e9e8f48cdc7634123c189645e57c54ca48a27932446fcb9576a00d3bb94731cd",
+    "cvs": "728e27698336b88764f228bf002457532de491f98e2cbcb9ab4674c825f91ee9"
+  },
+  "source_files": {
+    "jobs_part_01": "data/processed/jobs/processed_jobs_part_01.parquet",
+    "jobs_part_02": "data/processed/jobs/processed_jobs_part_02.parquet",
+    "jobs_part_03": "data/processed/jobs/processed_jobs_part_03.parquet",
+    "jobs_part_04": "data/processed/jobs/processed_jobs_part_04.parquet",
+    "cvs": "data/processed/cvs/processed_cvs.jsonl"
+  },
+  "storage": "offset_only_parquet_zstd",
+  "paid_api_calls": 0,
+  "model_weights_downloaded": false,
+  "configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2"
+}

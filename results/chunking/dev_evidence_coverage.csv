@@ -1,0 +1,3 @@
+strategy,queries,evidence_spans,fully_contained_spans,overlapping_spans,union_covered_spans,full_containment_percent
+fixed_size,24,27,27,27,27,100.0
+section_based,24,27,27,27,27,100.0

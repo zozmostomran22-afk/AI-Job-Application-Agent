@@ -1,0 +1,296 @@
+{
+  "stage": "05_Chunking",
+  "status": "completed",
+  "created_at_utc": "2026-12-12T00:01:56.743654+00:00",
+  "configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2",
+  "documents": 109989,
+  "documents_removed": 0,
+  "document_counts": {
+    "job_description": 100000,
+    "cv": 9989
+  },
+  "strategies": [
+    "fixed_size",
+    "section_based"
+  ],
+  "source_parts": [
+    {
+      "part": "jobs_part_01",
+      "document_type": "job_description",
+      "source_sha256": "783c458b7916a963b571b89f0bd822a6c52422560b834c1eebf086f3029536d7",
+      "configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2",
+      "documents": 25000,
+      "seconds": 71.654,
+      "outputs": {
+        "fixed_size": {
+          "path": "data/chunks/fixed_size/jobs_part_01.parquet",
+          "chunks": 128947,
+          "bytes": 1998467,
+          "sha256": "07f785d1dd93ceb818a627d5eda37a3d5ed32db2b056dca0992a2e7f9c64ba1b"
+        },
+        "section_based": {
+          "path": "data/chunks/section_based/jobs_part_01.parquet",
+          "chunks": 142946,
+          "bytes": 2268759,
+          "sha256": "93a7a058a1c66711263d457ccfb6c4fd6f585d2ba93a9417460d6ea9575423de"
+        }
+      }
+    },
+    {
+      "part": "jobs_part_02",
+      "document_type": "job_description",
+      "source_sha256": "14348c0b9ea476c1bffb81d235095c65e5aa49243719f922caa16a0e745def3e",
+      "configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2",
+      "documents": 25000,
+      "seconds": 95.012,
+      "outputs": {
+        "fixed_size": {
+          "path": "data/chunks/fixed_size/jobs_part_02.parquet",
+          "chunks": 152689,
+          "bytes": 2220722,
+          "sha256": "510d759ff32b10bed1d70a7488fae65d6ccfaa92efddd31312cb57f1fccf6eb0"
+        },
+        "section_based": {
+          "path": "data/chunks/section_based/jobs_part_02.parquet",
+          "chunks": 168639,
+          "bytes": 2517653,
+          "sha256": "65bf23722dd8634a17a1b6073e0970a010d7155b0eec28df4d143e02bac878bb"
+        }
+      }
+    },
+    {
+      "part": "jobs_part_03",
+      "document_type": "job_description",
+      "source_sha256": "534ca1d60879c8492d019474de00218c7e0a1995b36f781f3cda4bfbab020d19",
+      "configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2",
+      "documents": 25000,
+      "seconds": 49.617,
+      "outputs": {
+        "fixed_size": {
+          "path": "data/chunks/fixed_size/jobs_part_03.parquet",
+          "chunks": 79700,
+          "bytes": 1475965,
+          "sha256": "7bf51edf2c5c7e46ae3ed078552bfb79ca903f006ddd36ba845cc081846f1ad9"
+        },
+        "section_based": {
+          "path": "data/chunks/section_based/jobs_part_03.parquet",
+          "chunks": 90123,
+          "bytes": 1669077,
+          "sha256": "e252d83527416308ba1d9d6a2a720bd562398eab0120821799421f7953e03733"
+        }
+      }
+    },
+    {
+      "part": "jobs_part_04",
+      "document_type": "job_description",
+      "source_sha256": "e9e8f48cdc7634123c189645e57c54ca48a27932446fcb9576a00d3bb94731cd",
+      "configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2",
+      "documents": 25000,
+      "seconds": 64.621,
+      "outputs": {
+        "fixed_size": {
+          "path": "data/chunks/fixed_size/jobs_part_04.parquet",
+          "chunks": 98048,
+          "bytes": 1671530,
+          "sha256": "e63778a4071eea50e31770920ca00ae2ea126738bc4191e89cca84bd41fb91f0"
+        },
+        "section_based": {
+          "path": "data/chunks/section_based/jobs_part_04.parquet",
+          "chunks": 111279,
+          "bytes": 1917946,
+          "sha256": "e6613854a45eed522a788aa4c46027fa14d737fd49f8d4ba87c00ff2134c6a6c"
+        }
+      }
+    },
+    {
+      "part": "cvs",
+      "document_type": "cv",
+      "source_sha256": "728e27698336b88764f228bf002457532de491f98e2cbcb9ab4674c825f91ee9",
+      "configuration_sha256": "2645207779014baadca794507af9e5ceab2506b6a6e4e7b268aeac95cf59cac2",
+      "documents": 9989,
+      "seconds": 4.207,
+      "outputs": {
+        "fixed_size": {
+          "path": "data/chunks/fixed_size/cvs.parquet",
+          "chunks": 9989,
+          "bytes": 151803,
+          "sha256": "d25633c92454073e0185a46de108bb7964a884cd10f85f6a0cf3e11710d9ecff"
+        },
+        "section_based": {
+          "path": "data/chunks/section_based/cvs.parquet",
+          "chunks": 49945,
+          "bytes": 403623,
+          "sha256": "515628355b66507eeacb5bd064526db3a1edf6532909ba6f20327d5f301ecc29"
+        }
+      }
+    }
+  ],
+  "sum_part_processing_seconds": 285.111,
+  "chunk_statistics": [
+    {
+      "strategy": "fixed_size",
+      "document_type": "job_description",
+      "documents": 100000,
+      "chunks": 459384,
+      "mean_chunks_per_doc": 4.594,
+      "median_chunks_per_doc": 4.0,
+      "max_chunks_per_doc": 170,
+      "mean_tokens": 174.522,
+      "p95_tokens": 192,
+      "max_tokens": 192,
+      "zero_token_chunks": 0,
+      "documents_with_multiple_chunks": 89581,
+      "unsectioned_chunks": null
+    },
+    {
+      "strategy": "fixed_size",
+      "document_type": "cv",
+      "documents": 9989,
+      "chunks": 9989,
+      "mean_chunks_per_doc": 1.0,
+      "median_chunks_per_doc": 1.0,
+      "max_chunks_per_doc": 1,
+      "mean_tokens": 97.938,
+      "p95_tokens": 105,
+      "max_tokens": 113,
+      "zero_token_chunks": 0,
+      "documents_with_multiple_chunks": 0,
+      "unsectioned_chunks": null
+    },
+    {
+      "strategy": "section_based",
+      "document_type": "job_description",
+      "documents": 100000,
+      "chunks": 512987,
+      "mean_chunks_per_doc": 5.13,
+      "median_chunks_per_doc": 5.0,
+      "max_chunks_per_doc": 171,
+      "mean_tokens": 151.707,
+      "p95_tokens": 192,
+      "max_tokens": 192,
+      "zero_token_chunks": 0,
+      "documents_with_multiple_chunks": 90917,
+      "unsectioned_chunks": 124984.0
+    },
+    {
+      "strategy": "section_based",
+      "document_type": "cv",
+      "documents": 9989,
+      "chunks": 49945,
+      "mean_chunks_per_doc": 5.0,
+      "median_chunks_per_doc": 5.0,
+      "max_chunks_per_doc": 5,
+      "mean_tokens": 19.588,
+      "p95_tokens": 41,
+      "max_tokens": 43,
+      "zero_token_chunks": 0,
+      "documents_with_multiple_chunks": 9989,
+      "unsectioned_chunks": 0.0
+    }
+  ],
+  "storage": [
+    {
+      "strategy": "fixed_size",
+      "chunks": 469373,
+      "parquet_size_MB": 7.52,
+      "estimated_dense_float32_MB_384d": 720.96
+    },
+    {
+      "strategy": "section_based",
+      "chunks": 562932,
+      "parquet_size_MB": 8.78,
+      "estimated_dense_float32_MB_384d": 864.66
+    }
+  ],
+  "freshness": [
+    {
+      "split": "all",
+      "documents": 109989,
+      "source_reported_2026": 60000,
+      "source_reported_percent": 54.55,
+      "conservative_2026": 53873,
+      "conservative_percent": 48.98,
+      "privacy_flagged": 8412
+    },
+    {
+      "split": "dev",
+      "documents": 10999,
+      "source_reported_2026": 6000,
+      "source_reported_percent": 54.55,
+      "conservative_2026": 5387,
+      "conservative_percent": 48.98,
+      "privacy_flagged": 850
+    },
+    {
+      "split": "model_test",
+      "documents": 10999,
+      "source_reported_2026": 6000,
+      "source_reported_percent": 54.55,
+      "conservative_2026": 5388,
+      "conservative_percent": 48.99,
+      "privacy_flagged": 787
+    },
+    {
+      "split": "train",
+      "documents": 76992,
+      "source_reported_2026": 42000,
+      "source_reported_percent": 54.55,
+      "conservative_2026": 37711,
+      "conservative_percent": 48.98,
+      "privacy_flagged": 5903
+    },
+    {
+      "split": "workflow_test",
+      "documents": 10999,
+      "source_reported_2026": 6000,
+      "source_reported_percent": 54.55,
+      "conservative_2026": 5387,
+      "conservative_percent": 48.98,
+      "privacy_flagged": 872
+    }
+  ],
+  "development_reference_source": "notebook04_development_checkpoints",
+  "development_reference_queries": 24,
+  "development_reference_evidence_spans": 27,
+  "development_evidence_coverage": [
+    {
+      "strategy": "fixed_size",
+      "queries": 24,
+      "evidence_spans": 27,
+      "fully_contained_spans": 27,
+      "overlapping_spans": 27,
+      "union_covered_spans": 27,
+      "full_containment_percent": 100.0
+    },
+    {
+      "strategy": "section_based",
+      "queries": 24,
+      "evidence_spans": 27,
+      "fully_contained_spans": 27,
+      "overlapping_spans": 27,
+      "union_covered_spans": 27,
+      "full_containment_percent": 100.0
+    }
+  ],
+  "validation": {
+    "all_document_ids_preserved": true,
+    "split_membership_checked": true,
+    "unique_chunk_ids": true,
+    "token_budget_checked": true,
+    "development_evidence_offsets_checked": true,
+    "dev_union_coverage_checked": true
+  },
+  "paid_api_calls": 0,
+  "api_cost_usd": 0,
+  "embedding_index_created": false,
+  "held_out_reference_accessed": false,
+  "human_semantic_reference_review_pending": true,
+  "limitations": [
+    "Heuristic section detection; no guarantee all headings recognized.",
+    "Source dates not independently verified.",
+    "Structural evidence coverage is not retrieval quality.",
+    "Privacy flags retained; not clearance for external transmission or public release.",
+    "Only source offsets are stored; source documents must be available for retrieval.",
+    "Zero-token chunks, if any, must be skipped for embedding."
+  ]
+}

@@ -1,0 +1,17 @@
+strategy,document_type,split,chunks
+fixed_size,job_description,train,322255
+fixed_size,job_description,model_test,45356
+fixed_size,job_description,workflow_test,45924
+fixed_size,job_description,dev,45849
+fixed_size,cv,train,6992
+fixed_size,cv,model_test,999
+fixed_size,cv,dev,999
+fixed_size,cv,workflow_test,999
+section_based,job_description,train,359781
+section_based,job_description,model_test,50703
+section_based,job_description,workflow_test,51315
+section_based,job_description,dev,51188
+section_based,cv,train,34960
+section_based,cv,model_test,4995
+section_based,cv,dev,4995
+section_based,cv,workflow_test,4995

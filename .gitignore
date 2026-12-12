@@ -267,4 +267,7 @@ Thumbs.db
 /data/raw/jobs/english_jobs_100k_checkpoint.sqlite3
 
 
-
+# Temporary reference annotation workspace
+/results/splitting/annotation_workspace/
+/.cache/
+.env

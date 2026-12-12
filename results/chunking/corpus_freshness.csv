@@ -1,0 +1,6 @@
+split,documents,source_reported_2026,source_reported_percent,conservative_2026,conservative_percent,privacy_flagged
+all,109989,60000,54.55,53873,48.98,8412
+dev,10999,6000,54.55,5387,48.98,850
+model_test,10999,6000,54.55,5388,48.99,787
+train,76992,42000,54.55,37711,48.98,5903
+workflow_test,10999,6000,54.55,5387,48.98,872

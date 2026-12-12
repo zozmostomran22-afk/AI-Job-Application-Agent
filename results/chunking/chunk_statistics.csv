@@ -1,0 +1,5 @@
+strategy,document_type,documents,chunks,mean_chunks_per_doc,median_chunks_per_doc,max_chunks_per_doc,mean_tokens,p95_tokens,max_tokens,zero_token_chunks,documents_with_multiple_chunks,unsectioned_chunks
+fixed_size,job_description,100000,459384,4.594,4.0,170,174.522,192,192,0,89581,
+fixed_size,cv,9989,9989,1.0,1.0,1,97.938,105,113,0,0,
+section_based,job_description,100000,512987,5.13,5.0,171,151.707,192,192,0,90917,124984.0
+section_based,cv,9989,49945,5.0,5.0,5,19.588,41,43,0,9989,0.0
