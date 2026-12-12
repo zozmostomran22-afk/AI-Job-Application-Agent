@@ -1,0 +1,35 @@
+{
+    "seed": 42,
+    "split_strategy": "group_aware_role_and_freshness_balanced",
+    "target_ratios": {
+        "train": 0.7,
+        "dev": 0.1,
+        "model_test": 0.1,
+        "workflow_test": 0.1
+    },
+    "total_documents": 109989,
+    "total_groups": 99854,
+    "documents_removed": 0,
+    "actual_split_counts": {
+        "train": 76992,
+        "dev": 10999,
+        "model_test": 10999,
+        "workflow_test": 10999
+    },
+    "leakage_validation": {
+        "shared_document_ids": 0,
+        "exact_group_violations": 0,
+        "duplicate_group_violations": 0,
+        "cross_split_job_links": 0,
+        "cross_split_cv_links": 0,
+        "missing_documents": 0
+    },
+    "splitting_seconds": 10.95,
+    "independent_date_verification": false,
+    "near_duplicate_detection_is_approximate": true,
+    "evaluation_cases_prepared": true,
+    "reference_annotation_completed": true,
+    "reference_annotations_count": 82,
+    "workflow_evaluation_cases": 40,
+    "reference_human_review_pending": true
+}

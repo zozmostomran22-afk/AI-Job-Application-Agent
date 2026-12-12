@@ -1,0 +1,4 @@
+task_group,log_records,unique_tasks,input_tokens,output_tokens,total_tokens,total_latency_seconds,mean_latency_seconds
+Retrieval Development,23,23,34068.0,8980.0,43048.0,41.327,1.7968260869565216
+Retrieval Test,25,24,40773.0,9123.0,49896.0,38.446,1.5378399999999999
+Workflow Annotation,58,34,108891.0,96734.0,205625.0,263.084,4.871925925925926

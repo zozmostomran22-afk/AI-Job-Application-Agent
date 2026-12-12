@@ -1,0 +1,25 @@
+matched_roles,train,dev,model_test,workflow_test
+Account Executive,789,113,113,113
+Associate Product Manager,5,1,1,1
+BI Analyst,3,0,0,0
+Backend Engineer,84,12,12,12
+Business Analyst,61,9,9,9
+Business Development Manager,144,20,21,20
+Content Marketer,3,0,0,1
+Customer Success Associate,1,0,0,0
+Customer Support Specialist,20,3,3,3
+Data Analyst,80,11,12,11
+FP&A Analyst,4,1,1,1
+Financial Analyst,51,7,7,7
+Full Stack Engineer,66,9,9,9
+Junior Accountant,4,1,1,1
+Marketing Manager,206,30,30,30
+Operations Manager,242,35,35,35
+Performance Marketer,3,0,0,1
+Product Manager,439,63,62,63
+Program Coordinator,58,8,8,8
+Project Manager,798,115,114,117
+Sales Representative,404,58,58,58
+Software Engineer,1174,167,167,167
+Technical Product Manager,24,3,3,4
+Technical Support Specialist,15,2,2,2

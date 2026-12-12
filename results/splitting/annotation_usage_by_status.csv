@@ -1,0 +1,4 @@
+status,records,total_tokens,total_latency_seconds
+rate_limit,4,0.0,0.0
+success,81,219516.0,238.917
+validation_failed,21,79053.0,103.94

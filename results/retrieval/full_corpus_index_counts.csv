@@ -1,0 +1,9 @@
+strategy,split,chunks,dense_indexed,bm25_indexed
+fixed_size,train,329247,329247,329247
+fixed_size,dev,46848,46848,46848
+fixed_size,model_test,46355,46355,46355
+fixed_size,workflow_test,46923,46923,46923
+section_based,train,394741,394741,394741
+section_based,dev,56183,56183,56183
+section_based,model_test,55698,55698,55698
+section_based,workflow_test,56310,56310,56310

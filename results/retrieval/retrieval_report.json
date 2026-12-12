@@ -1,0 +1,372 @@
+{
+  "stage": "06_Retrieval",
+  "status": "completed",
+  "created_at_utc": "2026-12-12T16:52:56.479767+00:00",
+  "configuration_sha256": "9c728279fc98109eb45ed0e5672cfbfe2bd4110e9f4422841923ed7b6987178c",
+  "full_corpus_retained_documents": 109989,
+  "development_documents": 48,
+  "development_queries": 24,
+  "development_reference_source": "notebook04_development_checkpoints",
+  "configurations": 6,
+  "ranking_runs": 144,
+  "returned_hits": 1159,
+  "development_candidate_chunks_by_strategy": {
+    "fixed_size": 148,
+    "section_based": 257
+  },
+  "operational_statistics": [
+    {
+      "strategy": "fixed_size",
+      "method": "bm25",
+      "queries": 24,
+      "mean_candidates": 6.1666666667,
+      "mean_returned": 6.125,
+      "empty_results": 0
+    },
+    {
+      "strategy": "fixed_size",
+      "method": "dense",
+      "queries": 24,
+      "mean_candidates": 6.1666666667,
+      "mean_returned": 6.1666666667,
+      "empty_results": 0
+    },
+    {
+      "strategy": "fixed_size",
+      "method": "hybrid",
+      "queries": 24,
+      "mean_candidates": 6.1666666667,
+      "mean_returned": 6.1666666667,
+      "empty_results": 0
+    },
+    {
+      "strategy": "section_based",
+      "method": "bm25",
+      "queries": 24,
+      "mean_candidates": 10.7083333333,
+      "mean_returned": 8.4166666667,
+      "empty_results": 0
+    },
+    {
+      "strategy": "section_based",
+      "method": "dense",
+      "queries": 24,
+      "mean_candidates": 10.7083333333,
+      "mean_returned": 10.7083333333,
+      "empty_results": 0
+    },
+    {
+      "strategy": "section_based",
+      "method": "hybrid",
+      "queries": 24,
+      "mean_candidates": 10.7083333333,
+      "mean_returned": 10.7083333333,
+      "empty_results": 0
+    }
+  ],
+  "mean_timings": [
+    {
+      "strategy": "fixed_size",
+      "candidate_chunks": 6.1666666667,
+      "document_embedding_or_load_seconds": 0.0039319083,
+      "index_build_seconds": 0.0009850375,
+      "dense_search_seconds": 6.41375e-05,
+      "bm25_search_seconds": 7.24583e-05,
+      "rrf_fusion_seconds": 7.9083e-06,
+      "rank_total_seconds": 0.0002324583
+    },
+    {
+      "strategy": "section_based",
+      "candidate_chunks": 10.7083333333,
+      "document_embedding_or_load_seconds": 0.0037871542,
+      "index_build_seconds": 0.0010236583,
+      "dense_search_seconds": 4.93375e-05,
+      "bm25_search_seconds": 7.05958e-05,
+      "rrf_fusion_seconds": 1.10167e-05,
+      "rank_total_seconds": 0.0002359
+    }
+  ],
+  "model_load_seconds": 7.692448,
+  "document_embedding_cache_hits": 48,
+  "query_embedding_cache_hits_by_strategy_rows": 0,
+  "validation": {
+    "scope_membership": true,
+    "exact_offsets": true,
+    "ranking_uniqueness": true,
+    "synthetic_runtime_tests": true
+  },
+  "paid_api_calls": 0,
+  "api_cost_usd": 0,
+  "held_out_reference_accessed": false,
+  "global_corpus_index_created": true,
+  "relevance_metrics_computed": false,
+  "limitations": [
+    "All corpus chunks indexed in split partitions; relevance evaluation uses only 24 dev queries per scope here.",
+    "Short synthetic CVs can make scoped retrieval easy; report this in Notebook 07.",
+    "BM25 returns no zero-score filler; hybrid may return dense results with no keyword match.",
+    "RRF fusion time is not end-to-end hybrid latency. Cache-hit and cold embedding times differ.",
+    "No human semantic review performed here. Finalize Notebook 04 references before formal evaluation.",
+    "Local model download and package installation require internet once; all inference stays local."
+  ],
+  "corpus_configuration_sha256": "f7d43db2b91bf737cbfb1fa0cc03c3c0a7604c284910b8d75d893daf6f808fa8",
+  "indexed_documents": 109989,
+  "indexed_chunks_by_strategy": {
+    "fixed_size": 469373,
+    "section_based": 562932
+  },
+  "total_indexed_chunks": 1032305,
+  "corpus_wide_development_runs": 144,
+  "total_development_runs": 288,
+  "corpus_split_counts": [
+    {
+      "strategy": "fixed_size",
+      "split": "train",
+      "chunks": 329247,
+      "dense_indexed": 329247,
+      "bm25_indexed": 329247
+    },
+    {
+      "strategy": "fixed_size",
+      "split": "dev",
+      "chunks": 46848,
+      "dense_indexed": 46848,
+      "bm25_indexed": 46848
+    },
+    {
+      "strategy": "fixed_size",
+      "split": "model_test",
+      "chunks": 46355,
+      "dense_indexed": 46355,
+      "bm25_indexed": 46355
+    },
+    {
+      "strategy": "fixed_size",
+      "split": "workflow_test",
+      "chunks": 46923,
+      "dense_indexed": 46923,
+      "bm25_indexed": 46923
+    },
+    {
+      "strategy": "section_based",
+      "split": "train",
+      "chunks": 394741,
+      "dense_indexed": 394741,
+      "bm25_indexed": 394741
+    },
+    {
+      "strategy": "section_based",
+      "split": "dev",
+      "chunks": 56183,
+      "dense_indexed": 56183,
+      "bm25_indexed": 56183
+    },
+    {
+      "strategy": "section_based",
+      "split": "model_test",
+      "chunks": 55698,
+      "dense_indexed": 55698,
+      "bm25_indexed": 55698
+    },
+    {
+      "strategy": "section_based",
+      "split": "workflow_test",
+      "chunks": 56310,
+      "dense_indexed": 56310,
+      "bm25_indexed": 56310
+    }
+  ],
+  "index_build_statistics": [
+    {
+      "strategy": "fixed_size",
+      "part": "jobs_part_01",
+      "documents": 25000,
+      "chunks": 128947,
+      "encoded_chunks": 128802,
+      "reused_embeddings": 145,
+      "embedding_seconds": 5154.0162716992,
+      "dense_build_seconds": 1.0930738,
+      "sparse_build_seconds": 14.9100429,
+      "vector_bytes": 198062720,
+      "faiss_bytes": 199094528
+    },
+    {
+      "strategy": "section_based",
+      "part": "jobs_part_01",
+      "documents": 25000,
+      "chunks": 142946,
+      "encoded_chunks": 87466,
+      "reused_embeddings": 55480,
+      "embedding_seconds": 3514.4075912993,
+      "dense_build_seconds": 1.1312869,
+      "sparse_build_seconds": 14.2584444,
+      "vector_bytes": 219565184,
+      "faiss_bytes": 220708984
+    },
+    {
+      "strategy": "fixed_size",
+      "part": "jobs_part_02",
+      "documents": 25000,
+      "chunks": 152689,
+      "encoded_chunks": 152441,
+      "reused_embeddings": 248,
+      "embedding_seconds": 6511.9134678006,
+      "dense_build_seconds": 1.5715821,
+      "sparse_build_seconds": 34.9507343,
+      "vector_bytes": 234530432,
+      "faiss_bytes": 235752176
+    },
+    {
+      "strategy": "section_based",
+      "part": "jobs_part_02",
+      "documents": 25000,
+      "chunks": 168639,
+      "encoded_chunks": 106219,
+      "reused_embeddings": 62420,
+      "embedding_seconds": 4647.276048,
+      "dense_build_seconds": 1.4209533,
+      "sparse_build_seconds": 23.5650774,
+      "vector_bytes": 259029632,
+      "faiss_bytes": 260378976
+    },
+    {
+      "strategy": "fixed_size",
+      "part": "jobs_part_03",
+      "documents": 25000,
+      "chunks": 79700,
+      "encoded_chunks": 79642,
+      "reused_embeddings": 58,
+      "embedding_seconds": 3156.8181972,
+      "dense_build_seconds": 0.5715407,
+      "sparse_build_seconds": 12.7725189,
+      "vector_bytes": 122419328,
+      "faiss_bytes": 123057160
+    },
+    {
+      "strategy": "section_based",
+      "part": "jobs_part_03",
+      "documents": 25000,
+      "chunks": 90123,
+      "encoded_chunks": 51598,
+      "reused_embeddings": 38525,
+      "embedding_seconds": 2087.1057023999,
+      "dense_build_seconds": 0.722286,
+      "sparse_build_seconds": 12.8883037,
+      "vector_bytes": 138429056,
+      "faiss_bytes": 139150272
+    },
+    {
+      "strategy": "fixed_size",
+      "part": "jobs_part_04",
+      "documents": 25000,
+      "chunks": 98048,
+      "encoded_chunks": 97950,
+      "reused_embeddings": 98,
+      "embedding_seconds": 4184.6117934001,
+      "dense_build_seconds": 0.7787944,
+      "sparse_build_seconds": 17.9560202,
+      "vector_bytes": 150601856,
+      "faiss_bytes": 151386472
+    },
+    {
+      "strategy": "section_based",
+      "part": "jobs_part_04",
+      "documents": 25000,
+      "chunks": 111279,
+      "encoded_chunks": 68598,
+      "reused_embeddings": 42681,
+      "embedding_seconds": 2786.4424535,
+      "dense_build_seconds": 0.826971,
+      "sparse_build_seconds": 17.7924694,
+      "vector_bytes": 170924672,
+      "faiss_bytes": 171815136
+    },
+    {
+      "strategy": "fixed_size",
+      "part": "cvs",
+      "documents": 9989,
+      "chunks": 9989,
+      "encoded_chunks": 9989,
+      "reused_embeddings": 0,
+      "embedding_seconds": 225.1069413,
+      "dense_build_seconds": 0.0794853,
+      "sparse_build_seconds": 1.5769579,
+      "vector_bytes": 15343232,
+      "faiss_bytes": 15423376
+    },
+    {
+      "strategy": "section_based",
+      "part": "cvs",
+      "documents": 9989,
+      "chunks": 49945,
+      "encoded_chunks": 40779,
+      "reused_embeddings": 9166,
+      "embedding_seconds": 361.7288521,
+      "dense_build_seconds": 0.3266979,
+      "sparse_build_seconds": 2.1212469,
+      "vector_bytes": 76715648,
+      "faiss_bytes": 77115440
+    }
+  ],
+  "embedding_benchmark": {
+    "sample_rows_completed": 128947,
+    "sample_seconds": 5154.01627169922,
+    "chunks_per_second": 25.01874134702482,
+    "rough_hours_at_measured_rate_without_cross_strategy_reuse": 11.461463425017135,
+    "note": "Rough extrapolation only. Text length, CPU temperature, cache reuse and index construction change total time."
+  },
+  "local_index_storage_bytes": 3797841125,
+  "research_bm25": "SQLite FTS5 BM25, k1=1.2, b=0.75; split-specific",
+  "runtime_bm25": "pair-local BM25, k1=1.5, b=0.75",
+  "corpus_rankings_validation": true,
+  "held_out_text_indexed": true,
+  "corpus_operational_statistics": [
+    {
+      "strategy": "fixed_size",
+      "method": "bm25",
+      "queries": 24,
+      "mean_candidates": 46848.0,
+      "mean_returned": 20.0,
+      "empty_results": 0
+    },
+    {
+      "strategy": "fixed_size",
+      "method": "dense",
+      "queries": 24,
+      "mean_candidates": 46848.0,
+      "mean_returned": 20.0,
+      "empty_results": 0
+    },
+    {
+      "strategy": "fixed_size",
+      "method": "hybrid",
+      "queries": 24,
+      "mean_candidates": 46848.0,
+      "mean_returned": 20.0,
+      "empty_results": 0
+    },
+    {
+      "strategy": "section_based",
+      "method": "bm25",
+      "queries": 24,
+      "mean_candidates": 56183.0,
+      "mean_returned": 20.0,
+      "empty_results": 0
+    },
+    {
+      "strategy": "section_based",
+      "method": "dense",
+      "queries": 24,
+      "mean_candidates": 56183.0,
+      "mean_returned": 20.0,
+      "empty_results": 0
+    },
+    {
+      "strategy": "section_based",
+      "method": "hybrid",
+      "queries": 24,
+      "mean_candidates": 56183.0,
+      "mean_returned": 20.0,
+      "empty_results": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "completed_annotations": 82,
+    "logged_records": 106,
+    "records_with_token_usage": 102,
+    "input_tokens": 183732,
+    "output_tokens": 114837,
+    "total_tokens": 298569,
+    "total_recorded_latency_seconds": 342.857,
+    "mean_recorded_latency_seconds": 3.3613,
+    "validation_error_records": 16,
+    "tasks_with_validation_errors": 14,
+    "retry_records": 19,
+    "paid_api_cost_usd": 0.0,
+    "api_requests_during_reporting": 0,
+    "human_review_status": "pending",
+    "usage_scope": "Recorded batch usage only. Log records are not necessarily equivalent to API requests. Unlogged pilot calls or failed requests may not be included."
+}

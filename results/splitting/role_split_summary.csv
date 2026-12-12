@@ -1,0 +1,5 @@
+split,cv_roles_available,job_roles_available,pairable_roles
+train,24,24,24
+dev,24,20,20
+model_test,24,20,20
+workflow_test,24,22,22

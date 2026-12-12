@@ -1,0 +1,5 @@
+split,total_documents,source_reported_2026,conservative_2026,reported_freshness_percent,conservative_freshness_percent,reported_target_met,conservative_target_met,privacy_flagged,quality_flagged
+train,76992,42000,37711,54.55,48.98,True,True,5903,3864
+dev,10999,6000,5387,54.55,48.98,True,True,850,592
+model_test,10999,6000,5388,54.55,48.99,True,True,787,571
+workflow_test,10999,6000,5387,54.55,48.98,True,True,872,560

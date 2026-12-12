@@ -1,0 +1,19 @@
+{
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "reasoning_effort": "medium",
+    "retrieval_prompt": "retrieval_annotation_v1.txt",
+    "workflow_prompt": "workflow_annotation_v2.txt",
+    "retrieval_prompt_sha256": "21e64d11573fdb66a0188768eef512667e3f9f044edb0aec9e83781e94a36d88",
+    "workflow_prompt_sha256": "5827cae83753a20cab5b33059819ae99f3f56ac2f59cfc5e7fbc50e2b9ba41c9",
+    "retrieval_max_tokens": 1500,
+    "workflow_max_tokens": 4000,
+    "max_attempts": 3,
+    "development_annotations": 24,
+    "planned_retrieval_test_annotations": 24,
+    "planned_workflow_annotations": 34,
+    "annotation_method": "AI-assisted source-grounded annotation",
+    "human_review_required": true,
+    "structured_output": true,
+    "exact_evidence_validation": true
+}

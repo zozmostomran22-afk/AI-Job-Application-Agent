@@ -1,0 +1,28 @@
+{
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "retrieval_development_cases": 24,
+    "retrieval_test_cases": 24,
+    "workflow_annotated_cases": 34,
+    "workflow_routing_cases": 6,
+    "workflow_total_cases": 40,
+    "expected_annotations": 82,
+    "completed_annotations": 82,
+    "remaining_annotations": 0,
+    "completion_percent": 100.0,
+    "exact_evidence_validation": "passed",
+    "human_review_status": "pending",
+    "annotation_status": "ai_annotated_pending_human_review",
+    "api_requests_during_export": 0,
+    "paid_api_cost_usd": 0.0,
+    "workflow_case_distribution": {
+        "normal": 24,
+        "role_mismatch": 8,
+        "short_job_description": 2,
+        "missing_cv": 1,
+        "missing_job_description": 1,
+        "out_of_scope": 4
+    },
+    "total_retrieval_evidence_spans": 53,
+    "total_workflow_requirements": 267
+}

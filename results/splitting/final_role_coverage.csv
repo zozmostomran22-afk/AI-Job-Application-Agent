@@ -1,0 +1,25 @@
+role,cv_count,exact_job_matches,total_job_matches,primary_job_matches,covered
+Software Engineer,430,84,1675,1675,True
+Project Manager,398,169,1144,1140,True
+Account Executive,380,172,1128,1128,True
+Product Manager,453,63,627,585,True
+Sales Representative,459,57,578,578,True
+Operations Manager,427,70,347,347,True
+Marketing Manager,454,26,296,296,True
+Business Development Manager,407,53,205,205,True
+Backend Engineer,455,20,120,120,True
+Data Analyst,404,18,114,114,True
+Full Stack Engineer,422,26,93,93,True
+Business Analyst,422,17,88,88,True
+Program Coordinator,394,16,82,82,True
+Financial Analyst,433,25,72,72,True
+Technical Product Manager,394,12,34,34,True
+Customer Support Specialist,387,16,29,29,True
+Technical Support Specialist,414,5,21,21,True
+Associate Product Manager,438,5,8,8,True
+Junior Accountant,392,6,7,7,True
+FP&A Analyst,416,3,7,7,True
+Content Marketer,409,2,4,4,True
+Performance Marketer,392,1,4,4,True
+BI Analyst,426,0,3,3,True
+Customer Success Associate,383,1,1,1,True

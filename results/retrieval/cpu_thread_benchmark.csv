@@ -1,0 +1,6 @@
+cpu_threads,sample_chunks,seconds,chunks_per_second,estimated_hours_no_reuse
+12,128,5.975,21.422,13.39
+8,128,6.312,20.28,14.14
+6,128,6.882,18.598,15.42
+4,128,8.742,14.643,19.58
+2,128,12.058,10.616,27.01

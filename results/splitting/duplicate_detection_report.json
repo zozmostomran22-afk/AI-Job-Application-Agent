@@ -1,0 +1,36 @@
+{
+    "seed": 42,
+    "total_documents": 109989,
+    "final_duplicate_groups": 99854,
+    "documents_removed": 0,
+    "job_similarity_threshold": 0.85,
+    "cv_skills_similarity_threshold": 0.8,
+    "cv_max_year_difference": 1,
+    "shingle_size": 3,
+    "num_perm": 96,
+    "lsh_bands": 12,
+    "lsh_rows": 8,
+    "job_detection_statistics": {
+        "documents_seen": 100000,
+        "candidate_pairs": 62655,
+        "indexed_representatives": 99987,
+        "verified_pairs": 30029,
+        "accepted_links": 9979,
+        "exact_representatives_skipped": 13
+    },
+    "cv_detection_statistics": {
+        "documents_seen": 9989,
+        "verified_pairs": 7916,
+        "accepted_links": 143,
+        "profile_buckets": 3384
+    },
+    "merge_statistics": {
+        "exact_merges": 13,
+        "job_description_near_merges": 9979,
+        "cv_near_merges": 143
+    },
+    "covered_roles": 24,
+    "total_cv_roles": 24,
+    "job_detection_seconds": 133.88,
+    "cv_detection_seconds": 0.33
+}

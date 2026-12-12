@@ -1,0 +1,7 @@
+strategy,method,queries,mean_candidates,mean_returned,empty_results
+fixed_size,bm25,24,46848.0,20.0,0
+fixed_size,dense,24,46848.0,20.0,0
+fixed_size,hybrid,24,46848.0,20.0,0
+section_based,bm25,24,56183.0,20.0,0
+section_based,dense,24,56183.0,20.0,0
+section_based,hybrid,24,56183.0,20.0,0

@@ -1,0 +1,7 @@
+{
+  "sample_rows_completed": 128947,
+  "sample_seconds": 5154.01627169922,
+  "chunks_per_second": 25.01874134702482,
+  "rough_hours_at_measured_rate_without_cross_strategy_reuse": 11.461463425017135,
+  "note": "Rough extrapolation only. Text length, CPU temperature, cache reuse and index construction change total time."
+}

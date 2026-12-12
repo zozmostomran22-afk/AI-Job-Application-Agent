@@ -1,0 +1,5 @@
+split,cv,job_description,total_documents,actual_percentage,target_percentage
+train,6992,70000,76992,70.0,70.0
+dev,999,10000,10999,10.0,10.0
+model_test,999,10000,10999,10.0,10.0
+workflow_test,999,10000,10999,10.0,10.0
