@@ -1,0 +1,481 @@
+﻿example_id,text,label,source,group_id,group_split
+review_001,Compare my CV with this job description and identify my skills gaps.,completed,manually_reviewed_synthetic_template,review_review_001,train
+review_002,Review my resume against the vacancy and draft a tailored cover letter.,completed,manually_reviewed_synthetic_template,review_review_002,train
+review_003,"My request is: Identify matched and missing requirements, then write a targeted cover letter.",completed,manually_reviewed_synthetic_template,review_review_003,train
+review_004,Create a gap analysis and cover letter based on my resume and the job advert.,completed,manually_reviewed_synthetic_template,review_review_004,train
+review_005,Could you help me? I uploaded my CV and the job posting. Assess my fit and list missing qualifications.,completed,manually_reviewed_synthetic_template,review_review_005,train
+review_006,Please handle the following: Please assess my suitability for the role and flag claims I should verify.,completed,manually_reviewed_synthetic_template,review_review_006,train
+review_007,Can you help me with it?,insufficient_information,manually_reviewed_synthetic_template,review_review_007,train
+review_008,Please do the thing we discussed.,insufficient_information,manually_reviewed_synthetic_template,review_review_008,train
+review_009,My request is: Please proceed with the next step.,insufficient_information,manually_reviewed_synthetic_template,review_review_009,train
+review_010,"Do the analysis, but I have not explained what analysis I need.",insufficient_information,manually_reviewed_synthetic_template,review_review_010,train
+review_011,Could you help me? Analyze this for me.,insufficient_information,manually_reviewed_synthetic_template,review_review_011,train
+review_012,Please handle the following: I need help with a job-related matter. What should happen next?,insufficient_information,manually_reviewed_synthetic_template,review_review_012,train
+review_013,"I have a job description, but I have not uploaded my CV. Can you assess my fit?",missing_cv,manually_reviewed_synthetic_template,review_review_013,train
+review_014,Please tailor my application to this vacancy. I only attached the job posting.,missing_cv,manually_reviewed_synthetic_template,review_review_014,train
+review_015,My request is: Here is the job description. I do not have a CV ready to upload.,missing_cv,manually_reviewed_synthetic_template,review_review_015,train
+review_016,"The vacancy is available, but the applicant's CV is absent.",missing_cv,manually_reviewed_synthetic_template,review_review_016,train
+review_017,Could you help me? The job advert is attached; I will send my resume later.,missing_cv,manually_reviewed_synthetic_template,review_review_017,train
+review_018,"Please handle the following: Can you evaluate my application? The job ad is attached, not my CV.",missing_cv,manually_reviewed_synthetic_template,review_review_018,train
+review_019,"Here is my CV. Please compare it with the job I want, but I have not shared the vacancy.",missing_job_description,manually_reviewed_synthetic_template,review_review_019,train
+review_020,I uploaded my resume only. Can you tailor it to a role?,missing_job_description,manually_reviewed_synthetic_template,review_review_020,train
+review_021,My request is: Analyze my qualifications for this opening; the job specification is missing.,missing_job_description,manually_reviewed_synthetic_template,review_review_021,train
+review_022,The applicant CV is attached; there is no vacancy document.,missing_job_description,manually_reviewed_synthetic_template,review_review_022,train
+review_023,Could you help me? Please assess my fit for the position; the job description is not attached.,missing_job_description,manually_reviewed_synthetic_template,review_review_023,train
+review_024,Please handle the following: Please tailor my application. I haven't provided the target job description yet.,missing_job_description,manually_reviewed_synthetic_template,review_review_024,train
+review_025,What is the weather forecast for Cairo tomorrow?,out_of_scope,manually_reviewed_synthetic_template,review_review_025,train
+review_026,Write a Python script to sort a list of numbers.,out_of_scope,manually_reviewed_synthetic_template,review_review_026,train
+review_027,My request is: Debug this Java program; it throws a null pointer exception.,out_of_scope,manually_reviewed_synthetic_template,review_review_027,train
+review_028,Create a workout plan for a beginner.,out_of_scope,manually_reviewed_synthetic_template,review_review_028,train
+review_029,Could you help me? Find me a good restaurant near the office.,out_of_scope,manually_reviewed_synthetic_template,review_review_029,train
+review_030,Please handle the following: What is the capital city of Japan?,out_of_scope,manually_reviewed_synthetic_template,review_review_030,train
+completed_canonical_00_v01,I uploaded my CV and the job description. Please tailor my application.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v02,I uploaded my CV and the job description. Please tailor my application. Thank you.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v03,I uploaded my CV and the job description. Please tailor my application. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v04,Please I uploaded my CV and the job description. Please tailor my application.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v05,Please I uploaded my CV and the job description. Please tailor my application. Thank you.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v06,Please I uploaded my CV and the job description. Please tailor my application. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v07,Could you I uploaded my CV and the job description. Please tailor my application.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v08,Could you I uploaded my CV and the job description. Please tailor my application. Thank you.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_00_v09,Could you I uploaded my CV and the job description. Please tailor my application. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_00,train
+completed_canonical_01_v01,Compare my resume with the provided vacancy and identify skill gaps.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v02,Compare my resume with the provided vacancy and identify skill gaps. Thank you.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v03,Compare my resume with the provided vacancy and identify skill gaps. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v04,Please Compare my resume with the provided vacancy and identify skill gaps.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v05,Please Compare my resume with the provided vacancy and identify skill gaps. Thank you.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v06,Please Compare my resume with the provided vacancy and identify skill gaps. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v07,Could you Compare my resume with the provided vacancy and identify skill gaps.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v08,Could you Compare my resume with the provided vacancy and identify skill gaps. Thank you.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_01_v09,Could you Compare my resume with the provided vacancy and identify skill gaps. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_01,train
+completed_canonical_02_v01,Prepare a tailored cover letter using my CV and this job posting.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v02,Prepare a tailored cover letter using my CV and this job posting. Thank you.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v03,Prepare a tailored cover letter using my CV and this job posting. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v04,Please Prepare a tailored cover letter using my CV and this job posting.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v05,Please Prepare a tailored cover letter using my CV and this job posting. Thank you.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v06,Please Prepare a tailored cover letter using my CV and this job posting. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v07,Could you Prepare a tailored cover letter using my CV and this job posting.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v08,Could you Prepare a tailored cover letter using my CV and this job posting. Thank you.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_02_v09,Could you Prepare a tailored cover letter using my CV and this job posting. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_02,train
+completed_canonical_03_v01,Analyze my qualifications against the supplied job requirements.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v02,Analyze my qualifications against the supplied job requirements. Thank you.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v03,Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v04,Please Analyze my qualifications against the supplied job requirements.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v05,Please Analyze my qualifications against the supplied job requirements. Thank you.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v06,Please Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v07,Could you Analyze my qualifications against the supplied job requirements.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v08,Could you Analyze my qualifications against the supplied job requirements. Thank you.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_03_v09,Could you Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_03,test
+completed_canonical_04_v01,Review both documents and suggest improvements to my resume.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v02,Review both documents and suggest improvements to my resume. Thank you.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v03,Review both documents and suggest improvements to my resume. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v04,Please Review both documents and suggest improvements to my resume.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v05,Please Review both documents and suggest improvements to my resume. Thank you.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v06,Please Review both documents and suggest improvements to my resume. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v07,Could you Review both documents and suggest improvements to my resume.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v08,Could you Review both documents and suggest improvements to my resume. Thank you.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_04_v09,Could you Review both documents and suggest improvements to my resume. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_04,dev
+completed_canonical_05_v01,Help me prepare an application based on my CV and the job description.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v02,Help me prepare an application based on my CV and the job description. Thank you.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v03,Help me prepare an application based on my CV and the job description. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v04,Please Help me prepare an application based on my CV and the job description.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v05,Please Help me prepare an application based on my CV and the job description. Thank you.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v06,Please Help me prepare an application based on my CV and the job description. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v07,Could you Help me prepare an application based on my CV and the job description.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v08,Could you Help me prepare an application based on my CV and the job description. Thank you.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_05_v09,Could you Help me prepare an application based on my CV and the job description. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_05,train
+completed_canonical_06_v01,Identify relevant experience in my resume for this vacancy.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v02,Identify relevant experience in my resume for this vacancy. Thank you.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v03,Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v04,Please Identify relevant experience in my resume for this vacancy.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v05,Please Identify relevant experience in my resume for this vacancy. Thank you.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v06,Please Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v07,Could you Identify relevant experience in my resume for this vacancy.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v08,Could you Identify relevant experience in my resume for this vacancy. Thank you.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_06_v09,Could you Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_06,test
+completed_canonical_07_v01,Compare my skills with the requirements in the provided job description.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v02,Compare my skills with the requirements in the provided job description. Thank you.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v03,Compare my skills with the requirements in the provided job description. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v04,Please Compare my skills with the requirements in the provided job description.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v05,Please Compare my skills with the requirements in the provided job description. Thank you.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v06,Please Compare my skills with the requirements in the provided job description. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v07,Could you Compare my skills with the requirements in the provided job description.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v08,Could you Compare my skills with the requirements in the provided job description. Thank you.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_07_v09,Could you Compare my skills with the requirements in the provided job description. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_07,train
+completed_canonical_08_v01,Create an application improvement plan using both documents.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v02,Create an application improvement plan using both documents. Thank you.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v03,Create an application improvement plan using both documents. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v04,Please Create an application improvement plan using both documents.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v05,Please Create an application improvement plan using both documents. Thank you.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v06,Please Create an application improvement plan using both documents. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v07,Could you Create an application improvement plan using both documents.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v08,Could you Create an application improvement plan using both documents. Thank you.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_08_v09,Could you Create an application improvement plan using both documents. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_08,train
+completed_canonical_09_v01,Review my CV against this position and identify missing evidence.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v02,Review my CV against this position and identify missing evidence. Thank you.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v03,Review my CV against this position and identify missing evidence. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v04,Please Review my CV against this position and identify missing evidence.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v05,Please Review my CV against this position and identify missing evidence. Thank you.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v06,Please Review my CV against this position and identify missing evidence. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v07,Could you Review my CV against this position and identify missing evidence.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v08,Could you Review my CV against this position and identify missing evidence. Thank you.,completed,synthetic_template_variation,completed_canonical_09,dev
+completed_canonical_09_v09,Could you Review my CV against this position and identify missing evidence. Please explain the next steps.,completed,synthetic_template_variation,completed_canonical_09,dev
+missing_cv_canonical_00_v01,Here is the job description. Please tailor my application.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v02,Here is the job description. Please tailor my application. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v03,Here is the job description. Please tailor my application. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v04,Please Here is the job description. Please tailor my application.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v05,Please Here is the job description. Please tailor my application. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v06,Please Here is the job description. Please tailor my application. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v07,Could you Here is the job description. Please tailor my application.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v08,Could you Here is the job description. Please tailor my application. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_00_v09,Could you Here is the job description. Please tailor my application. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_00,train
+missing_cv_canonical_01_v01,I found this vacancy. Help me prepare a cover letter.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v02,I found this vacancy. Help me prepare a cover letter. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v03,I found this vacancy. Help me prepare a cover letter. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v04,Please I found this vacancy. Help me prepare a cover letter.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v05,Please I found this vacancy. Help me prepare a cover letter. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v06,Please I found this vacancy. Help me prepare a cover letter. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v07,Could you I found this vacancy. Help me prepare a cover letter.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v08,Could you I found this vacancy. Help me prepare a cover letter. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_01_v09,Could you I found this vacancy. Help me prepare a cover letter. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_01,train
+missing_cv_canonical_02_v01,Analyze this job posting and identify its required skills.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v02,Analyze this job posting and identify its required skills. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v03,Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v04,Please Analyze this job posting and identify its required skills.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v05,Please Analyze this job posting and identify its required skills. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v06,Please Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v07,Could you Analyze this job posting and identify its required skills.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v08,Could you Analyze this job posting and identify its required skills. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_02_v09,Could you Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_02,test
+missing_cv_canonical_03_v01,Please explain the qualifications required for this position.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v02,Please explain the qualifications required for this position. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v03,Please explain the qualifications required for this position. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v04,Please Please explain the qualifications required for this position.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v05,Please Please explain the qualifications required for this position. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v06,Please Please explain the qualifications required for this position. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v07,Could you Please explain the qualifications required for this position.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v08,Could you Please explain the qualifications required for this position. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_03_v09,Could you Please explain the qualifications required for this position. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_03,train
+missing_cv_canonical_04_v01,I want to apply for this job. Here is the vacancy description.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v02,I want to apply for this job. Here is the vacancy description. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v03,I want to apply for this job. Here is the vacancy description. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v04,Please I want to apply for this job. Here is the vacancy description.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v05,Please I want to apply for this job. Here is the vacancy description. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v06,Please I want to apply for this job. Here is the vacancy description. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v07,Could you I want to apply for this job. Here is the vacancy description.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v08,Could you I want to apply for this job. Here is the vacancy description. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_04_v09,Could you I want to apply for this job. Here is the vacancy description. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_04,train
+missing_cv_canonical_05_v01,Summarize the responsibilities and requirements in this posting.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v02,Summarize the responsibilities and requirements in this posting. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v03,Summarize the responsibilities and requirements in this posting. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v04,Please Summarize the responsibilities and requirements in this posting.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v05,Please Summarize the responsibilities and requirements in this posting. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v06,Please Summarize the responsibilities and requirements in this posting. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v07,Could you Summarize the responsibilities and requirements in this posting.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v08,Could you Summarize the responsibilities and requirements in this posting. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_05_v09,Could you Summarize the responsibilities and requirements in this posting. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_05,train
+missing_cv_canonical_06_v01,Help me understand this job opportunity.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v02,Help me understand this job opportunity. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v03,Help me understand this job opportunity. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v04,Please Help me understand this job opportunity.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v05,Please Help me understand this job opportunity. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v06,Please Help me understand this job opportunity. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v07,Could you Help me understand this job opportunity.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v08,Could you Help me understand this job opportunity. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_06_v09,Could you Help me understand this job opportunity. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_06,test
+missing_cv_canonical_07_v01,Identify the important keywords in this job description.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v02,Identify the important keywords in this job description. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v03,Identify the important keywords in this job description. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v04,Please Identify the important keywords in this job description.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v05,Please Identify the important keywords in this job description. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v06,Please Identify the important keywords in this job description. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v07,Could you Identify the important keywords in this job description.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v08,Could you Identify the important keywords in this job description. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_07_v09,Could you Identify the important keywords in this job description. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_07,dev
+missing_cv_canonical_08_v01,Prepare an application strategy for this vacancy.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v02,Prepare an application strategy for this vacancy. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v03,Prepare an application strategy for this vacancy. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v04,Please Prepare an application strategy for this vacancy.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v05,Please Prepare an application strategy for this vacancy. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v06,Please Prepare an application strategy for this vacancy. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v07,Could you Prepare an application strategy for this vacancy.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v08,Could you Prepare an application strategy for this vacancy. Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_08_v09,Could you Prepare an application strategy for this vacancy. Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_08,train
+missing_cv_canonical_09_v01,What skills are required for the job described here?,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v02,What skills are required for the job described here? Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v03,What skills are required for the job described here? Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v04,Please What skills are required for the job described here?,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v05,Please What skills are required for the job described here? Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v06,Please What skills are required for the job described here? Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v07,Could you What skills are required for the job described here?,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v08,Could you What skills are required for the job described here? Thank you.,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_cv_canonical_09_v09,Could you What skills are required for the job described here? Please explain the next steps.,missing_cv,synthetic_template_variation,missing_cv_canonical_09,dev
+missing_job_description_canonical_00_v01,Here is my CV. Please improve it for a software engineering role.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v02,Here is my CV. Please improve it for a software engineering role. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v03,Here is my CV. Please improve it for a software engineering role. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v04,Please Here is my CV. Please improve it for a software engineering role.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v05,Please Here is my CV. Please improve it for a software engineering role. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v06,Please Here is my CV. Please improve it for a software engineering role. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v07,Could you Here is my CV. Please improve it for a software engineering role.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v08,Could you Here is my CV. Please improve it for a software engineering role. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_00_v09,Could you Here is my CV. Please improve it for a software engineering role. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_00,train
+missing_job_description_canonical_01_v01,Review my resume and identify my strongest qualifications.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v02,Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v03,Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v04,Please Review my resume and identify my strongest qualifications.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v05,Please Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v06,Please Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v07,Could you Review my resume and identify my strongest qualifications.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v08,Could you Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_01_v09,Could you Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_01,test
+missing_job_description_canonical_02_v01,Can you improve my professional summary using my CV?,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v02,Can you improve my professional summary using my CV? Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v03,Can you improve my professional summary using my CV? Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v04,Please Can you improve my professional summary using my CV?,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v05,Please Can you improve my professional summary using my CV? Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v06,Please Can you improve my professional summary using my CV? Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v07,Could you Can you improve my professional summary using my CV?,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v08,Could you Can you improve my professional summary using my CV? Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_02_v09,Could you Can you improve my professional summary using my CV? Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_02,train
+missing_job_description_canonical_03_v01,I uploaded my resume. Suggest improvements to its experience section.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v02,I uploaded my resume. Suggest improvements to its experience section. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v03,I uploaded my resume. Suggest improvements to its experience section. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v04,Please I uploaded my resume. Suggest improvements to its experience section.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v05,Please I uploaded my resume. Suggest improvements to its experience section. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v06,Please I uploaded my resume. Suggest improvements to its experience section. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v07,Could you I uploaded my resume. Suggest improvements to its experience section.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v08,Could you I uploaded my resume. Suggest improvements to its experience section. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_03_v09,Could you I uploaded my resume. Suggest improvements to its experience section. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_03,dev
+missing_job_description_canonical_04_v01,Help me prepare a cover letter based on my resume.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v02,Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v03,Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v04,Please Help me prepare a cover letter based on my resume.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v05,Please Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v06,Please Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v07,Could you Help me prepare a cover letter based on my resume.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v08,Could you Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_04_v09,Could you Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_04,test
+missing_job_description_canonical_05_v01,Analyze my technical skills and professional experience.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v02,Analyze my technical skills and professional experience. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v03,Analyze my technical skills and professional experience. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v04,Please Analyze my technical skills and professional experience.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v05,Please Analyze my technical skills and professional experience. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v06,Please Analyze my technical skills and professional experience. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v07,Could you Analyze my technical skills and professional experience.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v08,Could you Analyze my technical skills and professional experience. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_05_v09,Could you Analyze my technical skills and professional experience. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_05,train
+missing_job_description_canonical_06_v01,Improve my resume for a data analyst position.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v02,Improve my resume for a data analyst position. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v03,Improve my resume for a data analyst position. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v04,Please Improve my resume for a data analyst position.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v05,Please Improve my resume for a data analyst position. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v06,Please Improve my resume for a data analyst position. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v07,Could you Improve my resume for a data analyst position.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v08,Could you Improve my resume for a data analyst position. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_06_v09,Could you Improve my resume for a data analyst position. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_06,train
+missing_job_description_canonical_07_v01,Identify the strongest achievements in my CV.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v02,Identify the strongest achievements in my CV. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v03,Identify the strongest achievements in my CV. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v04,Please Identify the strongest achievements in my CV.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v05,Please Identify the strongest achievements in my CV. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v06,Please Identify the strongest achievements in my CV. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v07,Could you Identify the strongest achievements in my CV.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v08,Could you Identify the strongest achievements in my CV. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_07_v09,Could you Identify the strongest achievements in my CV. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_07,dev
+missing_job_description_canonical_08_v01,Help me present my experience more professionally.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v02,Help me present my experience more professionally. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v03,Help me present my experience more professionally. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v04,Please Help me present my experience more professionally.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v05,Please Help me present my experience more professionally. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v06,Please Help me present my experience more professionally. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v07,Could you Help me present my experience more professionally.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v08,Could you Help me present my experience more professionally. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_08_v09,Could you Help me present my experience more professionally. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_08,train
+missing_job_description_canonical_09_v01,Review my resume and suggest ways to improve it.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v02,Review my resume and suggest ways to improve it. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v03,Review my resume and suggest ways to improve it. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v04,Please Review my resume and suggest ways to improve it.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v05,Please Review my resume and suggest ways to improve it. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v06,Please Review my resume and suggest ways to improve it. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v07,Could you Review my resume and suggest ways to improve it.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v08,Could you Review my resume and suggest ways to improve it. Thank you.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+missing_job_description_canonical_09_v09,Could you Review my resume and suggest ways to improve it. Please explain the next steps.,missing_job_description,synthetic_template_variation,missing_job_description_canonical_09,train
+out_of_scope_canonical_00_v01,Book a flight to London for next week.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v02,Book a flight to London for next week. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v03,Book a flight to London for next week. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v04,Please Book a flight to London for next week.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v05,Please Book a flight to London for next week. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v06,Please Book a flight to London for next week. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v07,Could you Book a flight to London for next week.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v08,Could you Book a flight to London for next week. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_00_v09,Could you Book a flight to London for next week. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_00,train
+out_of_scope_canonical_01_v01,Recommend a good restaurant in Cairo.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v02,Recommend a good restaurant in Cairo. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v03,Recommend a good restaurant in Cairo. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v04,Please Recommend a good restaurant in Cairo.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v05,Please Recommend a good restaurant in Cairo. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v06,Please Recommend a good restaurant in Cairo. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v07,Could you Recommend a good restaurant in Cairo.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v08,Could you Recommend a good restaurant in Cairo. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_01_v09,Could you Recommend a good restaurant in Cairo. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_01,train
+out_of_scope_canonical_02_v01,Explain how blockchain technology works.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v02,Explain how blockchain technology works. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v03,Explain how blockchain technology works. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v04,Please Explain how blockchain technology works.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v05,Please Explain how blockchain technology works. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v06,Please Explain how blockchain technology works. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v07,Could you Explain how blockchain technology works.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v08,Could you Explain how blockchain technology works. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_02_v09,Could you Explain how blockchain technology works. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_02,train
+out_of_scope_canonical_03_v01,Help me solve this calculus problem.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v02,Help me solve this calculus problem. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v03,Help me solve this calculus problem. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v04,Please Help me solve this calculus problem.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v05,Please Help me solve this calculus problem. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v06,Please Help me solve this calculus problem. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v07,Could you Help me solve this calculus problem.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v08,Could you Help me solve this calculus problem. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_03_v09,Could you Help me solve this calculus problem. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_03,dev
+out_of_scope_canonical_04_v01,Write a birthday invitation for my friend.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v02,Write a birthday invitation for my friend. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v03,Write a birthday invitation for my friend. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v04,Please Write a birthday invitation for my friend.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v05,Please Write a birthday invitation for my friend. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v06,Please Write a birthday invitation for my friend. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v07,Could you Write a birthday invitation for my friend.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v08,Could you Write a birthday invitation for my friend. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_04_v09,Could you Write a birthday invitation for my friend. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_04,dev
+out_of_scope_canonical_05_v01,Plan a vacation to Italy.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v02,Plan a vacation to Italy. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v03,Plan a vacation to Italy. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v04,Please Plan a vacation to Italy.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v05,Please Plan a vacation to Italy. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v06,Please Plan a vacation to Italy. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v07,Could you Plan a vacation to Italy.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v08,Could you Plan a vacation to Italy. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_05_v09,Could you Plan a vacation to Italy. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_05,test
+out_of_scope_canonical_06_v01,Translate this paragraph into French.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v02,Translate this paragraph into French. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v03,Translate this paragraph into French. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v04,Please Translate this paragraph into French.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v05,Please Translate this paragraph into French. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v06,Please Translate this paragraph into French. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v07,Could you Translate this paragraph into French.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v08,Could you Translate this paragraph into French. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_06_v09,Could you Translate this paragraph into French. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_06,train
+out_of_scope_canonical_07_v01,Recommend a new mobile phone.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v02,Recommend a new mobile phone. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v03,Recommend a new mobile phone. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v04,Please Recommend a new mobile phone.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v05,Please Recommend a new mobile phone. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v06,Please Recommend a new mobile phone. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v07,Could you Recommend a new mobile phone.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v08,Could you Recommend a new mobile phone. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_07_v09,Could you Recommend a new mobile phone. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_07,train
+out_of_scope_canonical_08_v01,Explain how to cook pasta.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v02,Explain how to cook pasta. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v03,Explain how to cook pasta. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v04,Please Explain how to cook pasta.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v05,Please Explain how to cook pasta. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v06,Please Explain how to cook pasta. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v07,Could you Explain how to cook pasta.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v08,Could you Explain how to cook pasta. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_08_v09,Could you Explain how to cook pasta. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_08,train
+out_of_scope_canonical_09_v01,Help me create a personal monthly budget.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v02,Help me create a personal monthly budget. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v03,Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v04,Please Help me create a personal monthly budget.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v05,Please Help me create a personal monthly budget. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v06,Please Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v07,Could you Help me create a personal monthly budget.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v08,Could you Help me create a personal monthly budget. Thank you.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+out_of_scope_canonical_09_v09,Could you Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,synthetic_template_variation,out_of_scope_canonical_09,test
+insufficient_information_canonical_00_v01,Help me with my application.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v02,Help me with my application. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v03,Help me with my application. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v04,Please Help me with my application.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v05,Please Help me with my application. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v06,Please Help me with my application. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v07,Could you Help me with my application.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v08,Could you Help me with my application. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_00_v09,Could you Help me with my application. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_00,train
+insufficient_information_canonical_01_v01,Can you improve this?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v02,Can you improve this? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v03,Can you improve this? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v04,Please Can you improve this?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v05,Please Can you improve this? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v06,Please Can you improve this? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v07,Could you Can you improve this?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v08,Could you Can you improve this? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_01_v09,Could you Can you improve this? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_01,train
+insufficient_information_canonical_02_v01,I need a better resume.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v02,I need a better resume. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v03,I need a better resume. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v04,Please I need a better resume.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v05,Please I need a better resume. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v06,Please I need a better resume. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v07,Could you I need a better resume.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v08,Could you I need a better resume. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_02_v09,Could you I need a better resume. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_02,test
+insufficient_information_canonical_03_v01,Please prepare everything for me.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v02,Please prepare everything for me. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v03,Please prepare everything for me. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v04,Please Please prepare everything for me.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v05,Please Please prepare everything for me. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v06,Please Please prepare everything for me. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v07,Could you Please prepare everything for me.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v08,Could you Please prepare everything for me. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_03_v09,Could you Please prepare everything for me. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_03,dev
+insufficient_information_canonical_04_v01,What should I do?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v02,What should I do? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v03,What should I do? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v04,Please What should I do?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v05,Please What should I do? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v06,Please What should I do? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v07,Could you What should I do?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v08,Could you What should I do? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_04_v09,Could you What should I do? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_04,train
+insufficient_information_canonical_05_v01,Can you review my documents?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v02,Can you review my documents? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v03,Can you review my documents? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v04,Please Can you review my documents?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v05,Please Can you review my documents? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v06,Please Can you review my documents? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v07,Could you Can you review my documents?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v08,Could you Can you review my documents? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_05_v09,Could you Can you review my documents? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_05,train
+insufficient_information_canonical_06_v01,Help me get a suitable job.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v02,Help me get a suitable job. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v03,Help me get a suitable job. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v04,Please Help me get a suitable job.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v05,Please Help me get a suitable job. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v06,Please Help me get a suitable job. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v07,Could you Help me get a suitable job.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v08,Could you Help me get a suitable job. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_06_v09,Could you Help me get a suitable job. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_06,dev
+insufficient_information_canonical_07_v01,I need some improvements.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v02,I need some improvements. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v03,I need some improvements. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v04,Please I need some improvements.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v05,Please I need some improvements. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v06,Please I need some improvements. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v07,Could you I need some improvements.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v08,Could you I need some improvements. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_07_v09,Could you I need some improvements. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_07,train
+insufficient_information_canonical_08_v01,Can you make it professional?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v02,Can you make it professional? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v03,Can you make it professional? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v04,Please Can you make it professional?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v05,Please Can you make it professional? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v06,Please Can you make it professional? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v07,Could you Can you make it professional?,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v08,Could you Can you make it professional? Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_08_v09,Could you Can you make it professional? Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_08,train
+insufficient_information_canonical_09_v01,Please check this for me.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v02,Please check this for me. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v03,Please check this for me. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v04,Please Please check this for me.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v05,Please Please check this for me. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v06,Please Please check this for me. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v07,Could you Please check this for me.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v08,Could you Please check this for me. Thank you.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
+insufficient_information_canonical_09_v09,Could you Please check this for me. Please explain the next steps.,insufficient_information,synthetic_template_variation,insufficient_information_canonical_09,test
