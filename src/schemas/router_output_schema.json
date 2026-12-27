@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "route": {
+      "type": "string",
+      "enum": [
+        "completed",
+        "missing_cv",
+        "missing_job_description",
+        "out_of_scope",
+        "insufficient_information"
+      ]
+    },
+    "model": {
+      "type": "string"
+    },
+    "prompt_version": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "route",
+    "model",
+    "prompt_version"
+  ],
+  "additionalProperties": false
+}
