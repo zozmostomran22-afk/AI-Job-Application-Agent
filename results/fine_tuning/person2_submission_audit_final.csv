@@ -1,0 +1,12 @@
+evidence,status
+router training data,COMPLETED
+manual review CSV,COMPLETED
+LoRA adapter,COMPLETED
+training history,COMPLETED
+Base and LoRA held-out evaluation,COMPLETED
+Large API: 90 valid held-out predictions,COMPLETED
+Large API: completed metrics,COMPLETED
+Offline calculator/artifact dispatch tests,COMPLETED
+Live LLM calculator function call,COMPLETED
+Live LLM artifact function call,COMPLETED
+Person 2 integration schema,COMPLETED

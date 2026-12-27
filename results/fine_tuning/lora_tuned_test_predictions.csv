@@ -1,0 +1,91 @@
+model,request,gold,prediction,latency_seconds,raw_output
+lora_tuned_test,Please Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,completed,0.17164244200012035, completed
+lora_tuned_test,Please Analyze this job posting and identify its required skills. Thank you.,missing_cv,missing_cv,0.2402275389999886, missing_cv
+lora_tuned_test,Plan a vacation to Italy. Thank you.,out_of_scope,out_of_scope,0.3211035819999779, out_of_scope
+lora_tuned_test,Could you Help me create a personal monthly budget. Thank you.,out_of_scope,out_of_scope,0.32099944199990205, out_of_scope
+lora_tuned_test,Analyze my qualifications against the supplied job requirements.,completed,completed,0.1646051869997791, completed
+lora_tuned_test,Could you Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,missing_cv,0.24370560599982127, missing_cv
+lora_tuned_test,Please Review my resume and identify my strongest qualifications.,missing_job_description,completed,0.1669011290000526, completed
+lora_tuned_test,Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,out_of_scope,0.31523416699974405, out_of_scope
+lora_tuned_test,Identify relevant experience in my resume for this vacancy. Thank you.,completed,completed,0.16417958600004567, completed
+lora_tuned_test,Could you Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,completed,0.16244061299994428, completed
+lora_tuned_test,Please check this for me.,insufficient_information,insufficient_information,0.24054032000003644, insufficient_information
+lora_tuned_test,Could you Help me understand this job opportunity. Please explain the next steps.,missing_cv,missing_cv,0.24094835799996872, missing_cv
+lora_tuned_test,Plan a vacation to Italy. Please explain the next steps.,out_of_scope,out_of_scope,0.3189885670003605, out_of_scope
+lora_tuned_test,Please Please check this for me. Please explain the next steps.,insufficient_information,insufficient_information,0.24143369300009, insufficient_information
+lora_tuned_test,Please Identify relevant experience in my resume for this vacancy.,completed,completed,0.16415511199966204, completed
+lora_tuned_test,Please Analyze my qualifications against the supplied job requirements. Thank you.,completed,completed,0.16706034199978603, completed
+lora_tuned_test,Analyze this job posting and identify its required skills.,missing_cv,missing_cv,0.24023632400030692, missing_cv
+lora_tuned_test,Help me understand this job opportunity. Thank you.,missing_cv,insufficient_information,0.2442927319998489, insufficient_information
+lora_tuned_test,Please Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,completed,0.1628846980001981, completed
+lora_tuned_test,Could you Plan a vacation to Italy. Please explain the next steps.,out_of_scope,out_of_scope,0.3210404159999598, out_of_scope
+lora_tuned_test,I need a better resume. Thank you.,insufficient_information,missing_job_description,0.3141124110002238, missing_job_description
+lora_tuned_test,Could you Help me create a personal monthly budget.,out_of_scope,out_of_scope,0.3198963750000985, out_of_scope
+lora_tuned_test,Please I need a better resume. Thank you.,insufficient_information,missing_job_description,0.3181619279998813, missing_job_description
+lora_tuned_test,Please Help me understand this job opportunity.,missing_cv,insufficient_information,0.2414433829999325, insufficient_information
+lora_tuned_test,Could you Help me understand this job opportunity.,missing_cv,insufficient_information,0.23960239999996702, insufficient_information
+lora_tuned_test,Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,completed,0.16448106899997583, completed
+lora_tuned_test,Please Help me create a personal monthly budget.,out_of_scope,out_of_scope,0.32080810399975235, out_of_scope
+lora_tuned_test,Please Help me create a personal monthly budget. Thank you.,out_of_scope,out_of_scope,0.32265936100020554, out_of_scope
+lora_tuned_test,Please Help me understand this job opportunity. Thank you.,missing_cv,insufficient_information,0.24037725799962573, insufficient_information
+lora_tuned_test,Please I need a better resume.,insufficient_information,missing_job_description,0.34588891600014904, missing_job_description
+lora_tuned_test,Identify relevant experience in my resume for this vacancy.,completed,completed,0.16571674800024994, completed
+lora_tuned_test,Please Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,out_of_scope,0.3137353790002635, out_of_scope
+lora_tuned_test,Please Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,completed,0.16442487699987396, completed
+lora_tuned_test,Could you Review my resume and identify my strongest qualifications.,missing_job_description,completed,0.16069934300003297, completed
+lora_tuned_test,Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,completed,0.1613612370001647, completed
+lora_tuned_test,Could you Identify relevant experience in my resume for this vacancy. Thank you.,completed,completed,0.16102883399980783, completed
+lora_tuned_test,Help me prepare a cover letter based on my resume.,missing_job_description,missing_job_description,0.31341640400023607, missing_job_description
+lora_tuned_test,Could you Help me understand this job opportunity. Thank you.,missing_cv,insufficient_information,0.24168986300037432, insufficient_information
+lora_tuned_test,Could you Analyze my qualifications against the supplied job requirements. Thank you.,completed,completed,0.16269059400019614, completed
+lora_tuned_test,Could you I need a better resume.,insufficient_information,missing_job_description,0.3161347290001686, missing_job_description
+lora_tuned_test,Help me understand this job opportunity.,missing_cv,insufficient_information,0.23685083100008342, insufficient_information
+lora_tuned_test,Analyze this job posting and identify its required skills. Thank you.,missing_cv,missing_cv,0.25149098300016703, missing_cv
+lora_tuned_test,Please Please check this for me.,insufficient_information,insufficient_information,0.23887954600013472, insufficient_information
+lora_tuned_test,Could you Analyze this job posting and identify its required skills. Thank you.,missing_cv,missing_cv,0.23984770700008085, missing_cv
+lora_tuned_test,Could you Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,missing_job_description,0.3122268490001261, missing_job_description
+lora_tuned_test,Please Identify relevant experience in my resume for this vacancy. Thank you.,completed,completed,0.16153319499971985, completed
+lora_tuned_test,Could you Analyze this job posting and identify its required skills.,missing_cv,missing_cv,0.23821798900007707, missing_cv
+lora_tuned_test,Please Analyze my qualifications against the supplied job requirements.,completed,completed,0.17145808599980228, completed
+lora_tuned_test,Could you Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,missing_job_description,0.32445437700016555, missing_job_description
+lora_tuned_test,Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,completed,0.163454301999991, completed
+lora_tuned_test,Could you Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,completed,0.16359367199993358, completed
+lora_tuned_test,Could you Please check this for me.,insufficient_information,insufficient_information,0.23958658199990168, insufficient_information
+lora_tuned_test,Could you Analyze my qualifications against the supplied job requirements.,completed,completed,0.1634197570001561, completed
+lora_tuned_test,Help me create a personal monthly budget. Thank you.,out_of_scope,out_of_scope,0.3146845490000487, out_of_scope
+lora_tuned_test,Review my resume and identify my strongest qualifications.,missing_job_description,completed,0.16218725199996697, completed
+lora_tuned_test,Could you I need a better resume. Please explain the next steps.,insufficient_information,missing_job_description,0.31394481400002405, missing_job_description
+lora_tuned_test,Could you Please check this for me. Please explain the next steps.,insufficient_information,insufficient_information,0.24250266700028078, insufficient_information
+lora_tuned_test,Plan a vacation to Italy.,out_of_scope,out_of_scope,0.3153835690000051, out_of_scope
+lora_tuned_test,Could you Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,completed,0.16195777699977043, completed
+lora_tuned_test,Please Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,missing_job_description,0.30934493199993085, missing_job_description
+lora_tuned_test,Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,completed,0.16320906600003582, completed
+lora_tuned_test,Could you Plan a vacation to Italy. Thank you.,out_of_scope,out_of_scope,0.31952507400001195, out_of_scope
+lora_tuned_test,Could you Please check this for me. Thank you.,insufficient_information,insufficient_information,0.2375752600000851, insufficient_information
+lora_tuned_test,Could you Identify relevant experience in my resume for this vacancy.,completed,completed,0.16054989199983538, completed
+lora_tuned_test,I need a better resume.,insufficient_information,missing_job_description,0.3165333130000363, missing_job_description
+lora_tuned_test,Please Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,completed,0.1641315880001457, completed
+lora_tuned_test,Please Plan a vacation to Italy. Thank you.,out_of_scope,out_of_scope,0.3207520559999466, out_of_scope
+lora_tuned_test,Please Help me prepare a cover letter based on my resume.,missing_job_description,missing_job_description,0.3128605920001064, missing_job_description
+lora_tuned_test,Could you I need a better resume. Thank you.,insufficient_information,missing_job_description,0.3186492609997913, missing_job_description
+lora_tuned_test,Please Plan a vacation to Italy.,out_of_scope,out_of_scope,0.3240954870002497, out_of_scope
+lora_tuned_test,Please Help me understand this job opportunity. Please explain the next steps.,missing_cv,insufficient_information,0.24749748300018837, insufficient_information
+lora_tuned_test,Please Please check this for me. Thank you.,insufficient_information,insufficient_information,0.2591229790000398, insufficient_information
+lora_tuned_test,Please Plan a vacation to Italy. Please explain the next steps.,out_of_scope,out_of_scope,0.31541921900043235, out_of_scope
+lora_tuned_test,Help me create a personal monthly budget.,out_of_scope,out_of_scope,0.315228919999754, out_of_scope
+lora_tuned_test,Please I need a better resume. Please explain the next steps.,insufficient_information,missing_job_description,0.31275668699981907, missing_job_description
+lora_tuned_test,Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,completed,0.1651684829998885, completed
+lora_tuned_test,Help me understand this job opportunity. Please explain the next steps.,missing_cv,insufficient_information,0.23971978899999158, insufficient_information
+lora_tuned_test,Analyze my qualifications against the supplied job requirements. Thank you.,completed,completed,0.16474453099999664, completed
+lora_tuned_test,Could you Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,missing_job_description,0.3139717690000907, missing_job_description
+lora_tuned_test,Please Analyze this job posting and identify its required skills.,missing_cv,missing_cv,0.23578390700004093, missing_cv
+lora_tuned_test,Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,completed,0.1598525909998898, completed
+lora_tuned_test,Please Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,missing_cv,0.23387848100037445, missing_cv
+lora_tuned_test,Please check this for me. Please explain the next steps.,insufficient_information,insufficient_information,0.25211399999989226, insufficient_information
+lora_tuned_test,I need a better resume. Please explain the next steps.,insufficient_information,missing_job_description,0.3222720459998527, missing_job_description
+lora_tuned_test,Please check this for me. Thank you.,insufficient_information,insufficient_information,0.2450511550000556, insufficient_information
+lora_tuned_test,Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,missing_cv,0.24298866000026464, missing_cv
+lora_tuned_test,Could you Plan a vacation to Italy.,out_of_scope,out_of_scope,0.3172798759997022, out_of_scope
+lora_tuned_test,Could you Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,out_of_scope,0.3215099569997619, out_of_scope
+lora_tuned_test,Please Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,completed,0.16515085799983353, completed
+lora_tuned_test,Could you Help me prepare a cover letter based on my resume.,missing_job_description,missing_job_description,0.3168363239997234, missing_job_description

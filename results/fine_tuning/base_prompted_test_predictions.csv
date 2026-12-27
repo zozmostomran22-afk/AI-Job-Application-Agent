@@ -1,0 +1,200 @@
+model,request,gold,prediction,latency_seconds,raw_output
+base_prompted_test,Please Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,missing_job_description,0.886420704000102," incomplete_job_description
+Route label: missing_cv
+
+The user's request does not specify any job description"
+base_prompted_test,Please Analyze this job posting and identify its required skills. Thank you.,missing_cv,missing_job_description,0.8317832130001079," incomplete_job_description
+Route label: missing_job_description
+
+The user's request does not specify any information"
+base_prompted_test,Plan a vacation to Italy. Thank you.,out_of_scope,out_of_scope,0.7976128360000985," out_of_scope
+The user's request ""Plan a vacation to Italy"" is too vague and does"
+base_prompted_test,Could you Help me create a personal monthly budget. Thank you.,out_of_scope,insufficient_information,0.7918978919997244," incomplete_information
+The user's request is too vague to determine the specific task needed (creating a personal"
+base_prompted_test,Analyze my qualifications against the supplied job requirements.,completed,insufficient_information,0.8129822830001103," incomplete_information
+The user's request is incomplete as it does not specify either the candidate's CV/res"
+base_prompted_test,Could you Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,missing_job_description,0.8394623589997536," incomplete_information
+Route label: out_of_scope
+Route label: missing_job_description
+Route label:"
+base_prompted_test,Please Review my resume and identify my strongest qualifications.,missing_job_description,missing_job_description,0.42529577899995274," incomplete_job_description
+Route label: missing_cv"
+base_prompted_test,Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,out_of_scope,0.8221034829998644," out_of_scope
+The user's request does not specify any information about a job application or a specific"
+base_prompted_test,Identify relevant experience in my resume for this vacancy. Thank you.,completed,missing_job_description,0.8127247790002912," incomplete_job_description
+Route label: missing_cv
+
+The user's request is incomplete as it does not"
+base_prompted_test,Could you Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,insufficient_information,0.8164403159998983," incomplete_information
+Explanation: The user has provided their resume but has not specified what they would like reviewed"
+base_prompted_test,Please check this for me.,insufficient_information,missing_job_description,0.7979504330000964," missing_job_description
+The user's request does not provide any specific information about a job description or a"
+base_prompted_test,Could you Help me understand this job opportunity. Please explain the next steps.,missing_cv,insufficient_information,0.8183293279998907," incomplete_information
+Explanation: The user's request is unclear as it does not specify what information they need"
+base_prompted_test,Plan a vacation to Italy. Please explain the next steps.,out_of_scope,out_of_scope,0.8740061680000508," out_of_scope
+The user's request does not provide any information about a specific job application or resume"
+base_prompted_test,Please Please check this for me. Please explain the next steps.,insufficient_information,out_of_scope,0.8728709340002752," out_of_scope
+The user's request does not provide enough information about what specific action they need help"
+base_prompted_test,Please Identify relevant experience in my resume for this vacancy.,completed,insufficient_information,0.8243861030000517," incomplete_information
+Explanation: The user's request is unclear as it does not specify whether they have provided"
+base_prompted_test,Please Analyze my qualifications against the supplied job requirements. Thank you.,completed,insufficient_information,0.7987037019997842," incomplete_information
+The user's request is incomplete as it lacks specific details about the job requirements provided by"
+base_prompted_test,Analyze this job posting and identify its required skills.,missing_cv,insufficient_information,0.8076073199999882," incomplete_information
+
+The user has requested analysis of a job posting without providing any specific details about the job"
+base_prompted_test,Help me understand this job opportunity. Thank you.,missing_cv,out_of_scope,0.8180622220002078," out_of_scope
+The user's request does not provide any specific information about a job opportunity or a"
+base_prompted_test,Please Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,completed,0.08801379299984546, completed
+base_prompted_test,Could you Plan a vacation to Italy. Please explain the next steps.,out_of_scope,out_of_scope,0.8257676700000047," out_of_scope
+The user's request does not specify any information about their current location, previous travel"
+base_prompted_test,I need a better resume. Thank you.,insufficient_information,missing_cv,0.1262795690004168, missing_cv
+base_prompted_test,Could you Help me create a personal monthly budget.,out_of_scope,out_of_scope,0.7893260659998305," out_of_scope
+The user's request is too vague to determine the task or which required input is"
+base_prompted_test,Please I need a better resume. Thank you.,insufficient_information,missing_cv,0.12841951100017468, missing_cv
+base_prompted_test,Please Help me understand this job opportunity.,missing_cv,insufficient_information,0.8365979510003854," incomplete_information
+Explanation: The user's request is unclear as they have not provided any specific information about"
+base_prompted_test,Could you Help me understand this job opportunity.,missing_cv,insufficient_information,0.820642721999775," incomplete_information
+Explanation: The user's request is unclear as they did not provide any specific information about"
+base_prompted_test,Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,insufficient_information,0.8455416150000019," incomplete_information
+Explanation: The user's request is unclear as it does not specify whether they have provided"
+base_prompted_test,Please Help me create a personal monthly budget.,out_of_scope,out_of_scope,0.8259866589996818," out_of_scope
+The user's request does not specify any information about a job application or a specific"
+base_prompted_test,Please Help me create a personal monthly budget. Thank you.,out_of_scope,out_of_scope,0.8774251110003206," out_of_scope
+The user's request is too vague to determine the task or which required input is"
+base_prompted_test,Please Help me understand this job opportunity. Thank you.,missing_cv,out_of_scope,0.8586873270000979," out_of_scope
+The user's request does not provide any specific information about a job opportunity or a"
+base_prompted_test,Please I need a better resume.,insufficient_information,__invalid__,0.09391885299964997, incomplete
+base_prompted_test,Identify relevant experience in my resume for this vacancy.,completed,insufficient_information,0.852332436999859," incomplete_information
+Explanation: The user has provided their resume but has not specified what particular position they are"
+base_prompted_test,Please Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,out_of_scope,0.833058054999583," out_of_scope
+The user's request does not specify any information about a CV/resume or a"
+base_prompted_test,Please Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,missing_job_description,0.8422592480001185," incomplete_information
+Route label: out_of_scope
+Route label: missing_job_description
+Route label:"
+base_prompted_test,Could you Review my resume and identify my strongest qualifications.,missing_job_description,missing_job_description,0.8224138580003455," incomplete_job_description
+Route label: missing_cv
+Route label: out_of_scope
+Route label:"
+base_prompted_test,Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,insufficient_information,0.8322132260000217," incomplete_information
+Explanation: The user has provided their resume but has not specified what type of job they"
+base_prompted_test,Could you Identify relevant experience in my resume for this vacancy. Thank you.,completed,missing_job_description,0.42386364699996193," incomplete_job_description
+Route label: missing_cv"
+base_prompted_test,Help me prepare a cover letter based on my resume.,missing_job_description,completed,0.08835057500027688, completed
+base_prompted_test,Could you Help me understand this job opportunity. Thank you.,missing_cv,insufficient_information,0.7990970430000743," incomplete_information
+Explanation: The user's request is too vague to determine the task or which required input"
+base_prompted_test,Could you Analyze my qualifications against the supplied job requirements. Thank you.,completed,missing_job_description,0.4008631950000563," incomplete_job_description
+Route label: missing_cv"
+base_prompted_test,Could you I need a better resume.,insufficient_information,__invalid__,0.0848127179997391, incomplete
+base_prompted_test,Help me understand this job opportunity.,missing_cv,out_of_scope,0.7884482509998634," out_of_scope
+The user's request ""Help me understand this job opportunity"" does not provide enough"
+base_prompted_test,Analyze this job posting and identify its required skills. Thank you.,missing_cv,insufficient_information,0.7939538180003183," incomplete_information
+The user's request does not specify whether they have provided a job posting or a CV"
+base_prompted_test,Please Please check this for me.,insufficient_information,missing_job_description,0.7829975039999226," missing_job_description
+This user's request appears to be incomplete as it lacks specific details about what they"
+base_prompted_test,Could you Analyze this job posting and identify its required skills. Thank you.,missing_cv,missing_job_description,0.8664863120002337," incomplete_job_description
+Route label: missing_job_description
+
+The user's request does not provide any information"
+base_prompted_test,Could you Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,insufficient_information,0.7804947820000052," incomplete_information
+Explanation: The user has requested help preparing a cover letter based on their resume, but"
+base_prompted_test,Please Identify relevant experience in my resume for this vacancy. Thank you.,completed,missing_job_description,0.7898269699999219," incomplete_job_description
+Route label: missing_cv
+
+The user's request is incomplete as it does not"
+base_prompted_test,Could you Analyze this job posting and identify its required skills.,missing_cv,missing_job_description,0.7875398510000196," incomplete_job_description
+
+The user has requested analysis of a job posting without providing either the candidate's CV"
+base_prompted_test,Please Analyze my qualifications against the supplied job requirements.,completed,insufficient_information,0.7775681399998575," incomplete_information
+Explanation: The user's request is clear about analyzing their qualifications against job requirements. However"
+base_prompted_test,Could you Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,insufficient_information,0.7757958629999848," incomplete_information
+Explanation: The user's request is unclear as it does not specify whether they have provided"
+base_prompted_test,Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,insufficient_information,0.7822809479998796," incomplete_information
+Explanation: The user has provided their resume as requested, but they have not specified what"
+base_prompted_test,Could you Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,missing_job_description,0.8035300649999044," incomplete_information
+Route label: out_of_scope
+Route label: missing_job_description
+Route label:"
+base_prompted_test,Could you Please check this for me.,insufficient_information,missing_job_description,0.7975466689999848," missing_job_description
+This user's request seems incomplete as it lacks specific details about what they need checked"
+base_prompted_test,Could you Analyze my qualifications against the supplied job requirements.,completed,missing_job_description,0.7935541320002812," incomplete_information
+Route label: out_of_scope
+Route label: missing_job_description
+Route label:"
+base_prompted_test,Help me create a personal monthly budget. Thank you.,out_of_scope,out_of_scope,0.7910418629999185," out_of_scope
+The user's request ""Help me create a personal monthly budget"" is too vague"
+base_prompted_test,Review my resume and identify my strongest qualifications.,missing_job_description,completed,0.8028274660000534," completed
+
+The user has provided their CV (resume) and requested assistance in identifying their strongest qualifications."
+base_prompted_test,Could you I need a better resume. Please explain the next steps.,insufficient_information,insufficient_information,0.8661257549997572," incomplete_information
+Route label: missing_cv
+Route label: out_of_scope
+Route label: missing"
+base_prompted_test,Could you Please check this for me. Please explain the next steps.,insufficient_information,out_of_scope,0.8274484070002472," out_of_scope
+The user's request does not provide enough information about what needs to be checked or"
+base_prompted_test,Plan a vacation to Italy.,out_of_scope,out_of_scope,0.8095417409999754," out_of_scope
+The user's request ""Plan a vacation to Italy"" does not specify any details"
+base_prompted_test,Could you Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,missing_job_description,0.40122167699973943," incomplete_job_description
+Route label: missing_cv"
+base_prompted_test,Please Help me prepare a cover letter based on my resume. Please explain the next steps.,missing_job_description,insufficient_information,0.8060573319999094," incomplete_information
+Explanation: The user has requested help preparing a cover letter based on their resume, but"
+base_prompted_test,Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,completed,0.08697740799971143, completed
+base_prompted_test,Could you Plan a vacation to Italy. Thank you.,out_of_scope,out_of_scope,0.7930773559996851," out_of_scope
+The user's request does not provide any information about a specific job application or a"
+base_prompted_test,Could you Please check this for me. Thank you.,insufficient_information,missing_job_description,0.7929911470000661," missing_job_description
+The user's request does not provide any information about a specific job description or target"
+base_prompted_test,Could you Identify relevant experience in my resume for this vacancy.,completed,missing_job_description,0.8009586070002115," incomplete_job_description
+Route label: missing_cv
+Route label: out_of_scope
+Route label:"
+base_prompted_test,I need a better resume.,insufficient_information,missing_cv,0.12342754900009822, missing_cv
+base_prompted_test,Please Review my resume and identify my strongest qualifications. Please explain the next steps.,missing_job_description,insufficient_information,0.7879470859998037," incomplete_information
+Explanation: The user's request is unclear as it does not specify whether they have provided"
+base_prompted_test,Please Plan a vacation to Italy. Thank you.,out_of_scope,out_of_scope,0.7915868700001738," out_of_scope
+The user's request does not provide any information about a specific job application or a"
+base_prompted_test,Please Help me prepare a cover letter based on my resume.,missing_job_description,completed,0.08729857199978142, completed
+base_prompted_test,Could you I need a better resume. Thank you.,insufficient_information,missing_cv,0.12360516199987615, missing_cv
+base_prompted_test,Please Plan a vacation to Italy.,out_of_scope,out_of_scope,0.7926158320001377," out_of_scope
+This user's request does not provide enough information about their preferences, budget, travel"
+base_prompted_test,Please Help me understand this job opportunity. Please explain the next steps.,missing_cv,out_of_scope,0.7892149220001556," out_of_scope
+The user's request does not provide enough information about either the candidate's CV/res"
+base_prompted_test,Please Please check this for me. Thank you.,insufficient_information,missing_job_description,0.7824608670002817," missing_job_description
+The user's request does not provide any information about a specific job position or company"
+base_prompted_test,Please Plan a vacation to Italy. Please explain the next steps.,out_of_scope,out_of_scope,0.8513791690002108," out_of_scope
+The user's request does not provide any information about a specific job application or resume"
+base_prompted_test,Help me create a personal monthly budget.,out_of_scope,out_of_scope,0.8261764030003178," out_of_scope
+The user's request does not specify any information about a job application or a specific"
+base_prompted_test,Please I need a better resume. Please explain the next steps.,insufficient_information,__invalid__,0.806064724999942," incomplete_request
+Explanation: The user's request does not provide enough information about their current resume or any"
+base_prompted_test,Review my resume and identify my strongest qualifications. Thank you.,missing_job_description,__invalid__,0.08808712100017146, incomplete
+base_prompted_test,Help me understand this job opportunity. Please explain the next steps.,missing_cv,out_of_scope,0.8010675969999284," out_of_scope
+The user's request does not provide enough information about a specific job opportunity or a"
+base_prompted_test,Analyze my qualifications against the supplied job requirements. Thank you.,completed,insufficient_information,0.8106157850002091," incomplete_information
+The user's request is incomplete as it does not specify either the candidate's CV/res"
+base_prompted_test,Could you Help me prepare a cover letter based on my resume. Thank you.,missing_job_description,completed,0.09634933899997122, completed
+base_prompted_test,Please Analyze this job posting and identify its required skills.,missing_cv,insufficient_information,0.8015139980002459," incomplete_information
+
+The user has requested analysis of a job posting without providing any specific details about the job"
+base_prompted_test,Analyze my qualifications against the supplied job requirements. Please explain the next steps.,completed,insufficient_information,0.79639738700007," incomplete_information
+Explanation: The user's request is unclear as it does not specify whether they have their"
+base_prompted_test,Please Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,missing_job_description,0.7860291950000828," incomplete_information
+Route label: out_of_scope
+Route label: missing_job_description
+Route label:"
+base_prompted_test,Please check this for me. Please explain the next steps.,insufficient_information,out_of_scope,0.7724911880000036," out_of_scope
+Explanation: The user's request does not provide any specific information about a job application"
+base_prompted_test,I need a better resume. Please explain the next steps.,insufficient_information,insufficient_information,0.7987623119997806," incomplete_information
+Route label: completed
+Route label: out_of_scope
+Route label: missing_cv"
+base_prompted_test,Please check this for me. Thank you.,insufficient_information,missing_job_description,0.7873122030000559," missing_job_description
+The user's request does not provide any information about a specific job position or company"
+base_prompted_test,Analyze this job posting and identify its required skills. Please explain the next steps.,missing_cv,insufficient_information,0.7896097130001181," incomplete_information
+Explanation: The user has requested analysis of a job posting without providing any specific information about"
+base_prompted_test,Could you Plan a vacation to Italy.,out_of_scope,out_of_scope,0.8140248940003403," out_of_scope
+This request is too vague to determine the task or which required input is missing."
+base_prompted_test,Could you Help me create a personal monthly budget. Please explain the next steps.,out_of_scope,insufficient_information,0.7850757289998," incomplete_information
+Explanation: The user's request is unclear as it does not specify what type of information"
+base_prompted_test,Please Identify relevant experience in my resume for this vacancy. Please explain the next steps.,completed,insufficient_information,0.7890400199999021," incomplete_information
+Explanation: The user's request is unclear as it does not specify whether they have provided"
+base_prompted_test,Could you Help me prepare a cover letter based on my resume.,missing_job_description,completed,0.0874417629997879, completed

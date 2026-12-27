@@ -1,0 +1,6 @@
+,completed,missing_cv,missing_job_description,out_of_scope,insufficient_information
+completed,0,0,8,0,10
+missing_cv,0,0,5,5,8
+missing_job_description,7,0,4,0,6
+out_of_scope,0,0,0,16,2
+insufficient_information,0,4,6,3,2

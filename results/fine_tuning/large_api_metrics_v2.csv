@@ -1,0 +1,2 @@
+provider,model_requested,actual_models_returned,n_test_examples,valid_predictions,invalid_predictions,accuracy,macro_f1,mean_latency_seconds,input_tokens,output_tokens,total_tokens,provider_reported_cost_usd,completed
+Kilo Gateway,nvidia/nemotron-3.5-lightning:free,nvidia/nemotron-3.5-lightning:free,90,90,0,0.4444444444444444,0.36191641895436266,14.858669345944453,17865,65108,82973,0.0,True
