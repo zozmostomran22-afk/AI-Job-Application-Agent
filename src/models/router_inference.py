@@ -1,3 +1,4 @@
+
 import json
 import torch
 
@@ -14,6 +15,8 @@ VALID_LABELS = {
 
 
 def predict_route(text, model=None, tokenizer=None):
+    """Classify a user request using the fine-tuned LoRA router."""
+
     if not isinstance(text, str) or not text.strip():
         raise ValueError("Input text must be a non-empty string.")
 
@@ -28,7 +31,7 @@ Return only a JSON object:
 {{"route": "category_name"}}
 
 User request:
-{text}
+{text.strip()}
 """
 
     inputs = tokenizer(
@@ -41,10 +44,11 @@ User request:
             **inputs,
             max_new_tokens=50,
             do_sample=False,
-            pad_token_id=tokenizer.eos_token_id
+            pad_token_id=tokenizer.eos_token_id,
         )
 
     generated = outputs[0][inputs["input_ids"].shape[1]:]
+
     response = tokenizer.decode(
         generated,
         skip_special_tokens=True
@@ -52,6 +56,10 @@ User request:
 
     try:
         result = json.loads(response)
+
+        if not isinstance(result, dict):
+            raise ValueError("Model output must be a JSON object.")
+
         route = result.get("route")
 
         if route not in VALID_LABELS:
@@ -59,7 +67,7 @@ User request:
 
         return {"route": route}
 
-    except (json.JSONDecodeError, AttributeError, TypeError):
+    except (json.JSONDecodeError, ValueError, AttributeError, TypeError):
         return {
             "route": "insufficient_information",
             "raw_response": response,
