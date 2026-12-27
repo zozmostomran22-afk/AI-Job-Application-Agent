@@ -1,0 +1,23 @@
+[
+  {
+    "case": "invalid calculator range",
+    "result": {
+      "status": "error",
+      "error": "matched_requirements must be between 0 and total_requirements."
+    }
+  },
+  {
+    "case": "unknown tool",
+    "result": {
+      "status": "error",
+      "error": "Unknown tool: missing_tool"
+    }
+  },
+  {
+    "case": "artifact write without confirmation",
+    "result": {
+      "status": "confirmation_required",
+      "message": "User confirmation is required before writing an artifact."
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "calculator_tool_success": true,
+  "artifact_tool_success": true,
+  "calculator_live_status": "success",
+  "artifact_live_status": "success",
+  "calculator_result": {
+    "requested_tool": "calculate_requirement_coverage",
+    "status": "success",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "finish_reason": "tool_calls",
+    "assistant_content": null,
+    "trace": [
+      {
+        "tool": "calculate_requirement_coverage",
+        "tool_call_id": "call-14af71d7-0c8c-46f8-b9b9-47ce33c7c99a",
+        "arguments": "{\"matched_requirements\": 7, \"total_requirements\": 10}",
+        "dispatch_result": {
+          "status": "success",
+          "result": {
+            "matched_requirements": 7,
+            "total_requirements": 10,
+            "coverage_percent": 70.0,
+            "missing_requirements": 3
+          }
+        }
+      }
+    ],
+    "tool_called": true,
+    "tool_succeeded": true,
+    "error": ""
+  },
+  "artifact_result": {
+    "requested_tool": "create_application_artifact",
+    "status": "success",
+    "actual_model": "nvidia/nemotron-3.5-lightning:free",
+    "finish_reason": "tool_calls",
+    "assistant_content": null,
+    "trace": [
+      {
+        "tool": "create_application_artifact",
+        "tool_call_id": "call-9417f496-810e-48e0-9581-6cb2501bfb4f",
+        "arguments": "{\"candidate_name\": \"Demo Candidate\", \"job_title\": \"Data Analyst\", \"summary\": \"Demonstration-only application review artifact.\", \"strengths\": [\"Python\", \"SQL\"], \"gaps\": [\"More project experience\"]}",
+        "dispatch_result": {
+          "status": "success",
+          "result": {
+            "status": "success",
+            "artifact_path": "/kaggle/working/Person2_Outputs/artifacts/application_review_Data_Analyst.md"
+          }
+        }
+      }
+    ],
+    "tool_called": true,
+    "tool_succeeded": true,
+    "error": "",
+    "user_confirmed": true
+  },
+  "local_tools_tested": true,
+  "note": "Provider-mediated function calling is counted only when an actual tool call was returned and dispatched successfully."
+}

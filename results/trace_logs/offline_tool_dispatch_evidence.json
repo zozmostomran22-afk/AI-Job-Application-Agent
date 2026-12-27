@@ -1,0 +1,21 @@
+{
+  "offline_calculator": {
+    "status": "success",
+    "result": {
+      "matched_requirements": 7,
+      "total_requirements": 10,
+      "coverage_percent": 70.0,
+      "missing_requirements": 3
+    }
+  },
+  "invalid_argument_handling": {
+    "status": "error",
+    "error": "matched_requirements must be between 0 and total_requirements."
+  },
+  "artifact_confirmation_gate": {
+    "status": "confirmation_required",
+    "message": "User confirmation is required before writing an artifact."
+  },
+  "offline_tests_passed": true,
+  "provider_live_function_calling": "separately audited"
+}
