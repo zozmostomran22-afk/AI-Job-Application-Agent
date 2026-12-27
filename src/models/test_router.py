@@ -1,20 +1,24 @@
-from router_inference import predict_route
+
+import pytest
+
+from src.models.router_inference import predict_route
 
 
 def test_empty_input():
-    try:
+    with pytest.raises(ValueError):
         predict_route("")
-    except ValueError:
-        print("PASS: Empty input validation")
 
 
-def test_invalid_input():
-    try:
+def test_whitespace_input():
+    with pytest.raises(ValueError):
+        predict_route("   ")
+
+
+def test_none_input():
+    with pytest.raises(ValueError):
         predict_route(None)
-    except ValueError:
-        print("PASS: Invalid input validation")
 
 
-if __name__ == "__main__":
-    test_empty_input()
-    test_invalid_input()
+def test_numeric_input():
+    with pytest.raises(ValueError):
+        predict_route(123)
