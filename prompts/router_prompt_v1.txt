@@ -1,0 +1,1 @@
+Classify the request into exactly one label: completed, missing_cv, missing_job_description, out_of_scope, insufficient_information. Return only the label.
