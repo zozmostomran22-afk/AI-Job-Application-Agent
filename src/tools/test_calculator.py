@@ -1,7 +1,10 @@
+
 import pytest
 
 from src.tools.calculator import calculate_requirement_coverage
 
+
+# Valid calculations
 
 def test_valid_calculation():
     result = calculate_requirement_coverage(7, 10)
@@ -26,6 +29,8 @@ def test_zero_matched_requirements():
     assert result["missing_requirements"] == 10
 
 
+# Invalid values
+
 def test_invalid_total():
     with pytest.raises(ValueError):
         calculate_requirement_coverage(5, 0)
@@ -41,6 +46,23 @@ def test_matched_greater_than_total():
         calculate_requirement_coverage(11, 10)
 
 
+def test_negative_total():
+    with pytest.raises(ValueError):
+        calculate_requirement_coverage(5, -10)
+
+
+# Invalid input types
+
 def test_invalid_input_types():
     with pytest.raises(TypeError):
         calculate_requirement_coverage(5.5, 10)
+
+
+def test_float_total():
+    with pytest.raises(TypeError):
+        calculate_requirement_coverage(5, 10.5)
+
+
+def test_string_input():
+    with pytest.raises(TypeError):
+        calculate_requirement_coverage("5", 10)
