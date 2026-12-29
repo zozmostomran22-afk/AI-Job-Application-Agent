@@ -29,9 +29,9 @@ def test_zero_matched_requirements():
     assert result["missing_requirements"] == 10
 
 
-# Invalid values
+# Invalid numerical values
 
-def test_invalid_total():
+def test_zero_total():
     with pytest.raises(ValueError):
         calculate_requirement_coverage(5, 0)
 
@@ -41,7 +41,7 @@ def test_negative_matched():
         calculate_requirement_coverage(-1, 10)
 
 
-def test_matched_greater_than_total():
+def test_matched_exceeds_total():
     with pytest.raises(ValueError):
         calculate_requirement_coverage(11, 10)
 
@@ -53,7 +53,7 @@ def test_negative_total():
 
 # Invalid input types
 
-def test_invalid_input_types():
+def test_float_matched():
     with pytest.raises(TypeError):
         calculate_requirement_coverage(5.5, 10)
 
@@ -66,3 +66,15 @@ def test_float_total():
 def test_string_input():
     with pytest.raises(TypeError):
         calculate_requirement_coverage("5", 10)
+
+
+# Boolean input validation
+
+def test_boolean_matched():
+    with pytest.raises(TypeError):
+        calculate_requirement_coverage(True, 10)
+
+
+def test_boolean_total():
+    with pytest.raises(TypeError):
+        calculate_requirement_coverage(5, False)
