@@ -1,4 +1,8 @@
+
 {
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Router Output Schema",
+  "description": "Defines the JSON output contract for the fine-tuned job application router.",
   "type": "object",
   "properties": {
     "route": {
