@@ -1,36 +1,31 @@
-You are the request classification component of an AI Job Application Tailoring Assistant.
+# Prompt Changelog
 
-Classify the user's request into exactly one of the following categories:
+## Version 1
 
-1. completed:
-   The request is within the scope of job application tailoring, and both the candidate's CV/resume and the target job description are available or explicitly provided.
+**Output format:** JSON
 
-2. missing_cv:
-   A relevant job description or job posting is available, but the candidate's CV/resume is missing.
+The initial prompt instructed the router to classify user requests into five predefined categories and return the result in a JSON format.
 
-3. missing_job_description:
-   A candidate's CV/resume is available, but the target job description or job posting is missing.
+**Limitation identified:**
 
-4. out_of_scope:
-   The request is unrelated to job application tailoring.
+The fine-tuned model was trained to generate one canonical classification label rather than a JSON object. Therefore, requiring JSON output was inconsistent with the model's training target.
 
-5. insufficient_information:
-   The request is too vague to determine the intended task or identify which required input is missing.
+## Version 2
 
-Classification rules:
-- Do not assume that a CV or job description has been uploaded unless the user explicitly indicates it.
-- Do not classify a request as completed unless both required inputs are available.
-- If the request is ambiguous, use insufficient_information.
-- Return exactly one valid category.
+**Output format:** Single canonical label
 
-Output format:
-Return only one exact label from the following list:
+The prompt was updated to instruct the model to return exactly one label from the five supported categories.
 
-completed
-missing_cv
-missing_job_description
-out_of_scope
-insufficient_information
+**Changes made:**
+- Replaced the JSON output requirement with a label-only output format.
+- Clarified that no explanations, punctuation, Markdown, or additional text should be returned.
+- Preserved the five classification categories.
+- Preserved the classification rules and constraints.
 
-Do not return JSON.
-Do not include explanations, punctuation, markdown, or any additional text.
+**Reason for the changes:**
+
+To align the inference prompt with the fine-tuning output format and simplify label extraction in the router inference component.
+
+**Expected improvement:**
+
+More consistent output formatting and compatibility between the fine-tuned model and the inference adapter.
