@@ -24,5 +24,13 @@ Classification rules:
 - Return exactly one valid category.
 
 Output format:
-Return only a valid JSON object:
-{"route": "category_name"}
+Return only one exact label from the following list:
+
+completed
+missing_cv
+missing_job_description
+out_of_scope
+insufficient_information
+
+Do not return JSON.
+Do not include explanations, punctuation, markdown, or any additional text.
