@@ -4,7 +4,8 @@
 
 **File:** `router_classification_prompt.txt`
 
-**Purpose:** Classify incoming user requests for the AI Job Application Tailoring Assistant into one of five predefined categories.
+**Purpose:**  
+Classify incoming user requests for the AI Job Application Tailoring Assistant into one of five predefined categories.
 
 ### Classification Categories
 
