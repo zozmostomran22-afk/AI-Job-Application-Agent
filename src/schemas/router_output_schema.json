@@ -12,16 +12,22 @@
       ]
     },
     "model": {
-      "type": "string"
+      "type": "string",
+      "minLength": 1
     },
-    "prompt_version": {
+    "latency_seconds": {
+      "type": "number",
+      "minimum": 0
+    },
+    "raw_output": {
       "type": "string"
     }
   },
   "required": [
     "route",
     "model",
-    "prompt_version"
+    "latency_seconds",
+    "raw_output"
   ],
   "additionalProperties": false
 }
